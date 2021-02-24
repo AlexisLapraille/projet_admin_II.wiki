@@ -1,2 +1,2 @@
-# - Analyse de la sécurité
-# - Sécurisation du service
+# Analyse de la sécurité
+# Sécurisation du service
