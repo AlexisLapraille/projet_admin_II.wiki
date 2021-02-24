@@ -1,6 +1,6 @@
 # Maintenance du service
 ## Organisation des configurations
-## Commande utiles
+## Commande utiles pour le service DNS
 - Ajouter :
 - Supprimer :
 - Modifier :
