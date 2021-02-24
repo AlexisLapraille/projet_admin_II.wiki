@@ -2,6 +2,6 @@
 
 ## Organisation
 ## Commande utiles
-### Ajouter
-### Supprimer
-### Modifier
+- Ajouter :
+- Supprimer :
+- Modifier :
