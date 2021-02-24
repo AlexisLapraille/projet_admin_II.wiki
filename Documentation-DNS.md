@@ -6,6 +6,8 @@
 - Modifier :
 ## Mise à jour
 ## Troubleshooting
-- Chemin des logs : "cd /var/log"
+- Chemin des logs : "/var/log"
+- Voir tout les logs : ls
+- Afiicher un log : cat "xxx.log"
 ## Erreur fréquentes
 - (type d'erreur) -> (solution/comment les corriger)
