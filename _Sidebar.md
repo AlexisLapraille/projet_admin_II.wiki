@@ -17,10 +17,10 @@
 * [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-R%C3%A9seau-Interne)
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-R%C3%A9seau-Interne)
 ### Mail
-* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
-* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
-* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-DNS)
-* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-DNS)
+* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-Mail)
+* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-Mail)
+* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-Mail)
+* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-Mail)
 ### VoIP
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-VoIP)
 * [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-VoIP)
