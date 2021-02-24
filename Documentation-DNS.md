@@ -6,6 +6,6 @@
 - Modifier :
 ## Mise à jour
 ## Troubleshooting
-- Chemin des logs : ...
+- Chemin des logs : "cd /var/log"
 ## Erreur fréquentes
 - (type d'erreur) -> (solution/comment les corriger)
