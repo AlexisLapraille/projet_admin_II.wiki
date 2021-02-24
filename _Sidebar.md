@@ -23,7 +23,7 @@
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-Mail)
 ### VoIP
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-VoIP)
-* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-VoIP)
+* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configuration-VoIP)
 * [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-VoIP)
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-VoIP)
 ### Prototype
