@@ -13,19 +13,19 @@
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-Web)
 ### Réseau Interne
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-R%C3%A9seau-Interne)
-* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
-* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-DNS)
-* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-DNS)
+* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-R%C3%A9seau-Interne)
+* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-R%C3%A9seau-Interne)
+* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-R%C3%A9seau-Interne)
 ### Mail
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
 * [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
 * [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-DNS)
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-DNS)
 ### VoIP
-* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
-* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
-* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-DNS)
-* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-DNS)
+* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-VoIP)
+* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-VoIP)
+* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-VoIP)
+* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-VoIP)
 ### Prototype
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
 * [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
