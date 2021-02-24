@@ -27,7 +27,7 @@
 * [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-VoIP)
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-VoIP)
 ### Prototype
-* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
-* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-DNS)
-* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-DNS)
-* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-DNS)
+* [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-Prototype)
+* [Configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configurations-Prototype)
+* [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-Prototype)
+* [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-Prototype)
