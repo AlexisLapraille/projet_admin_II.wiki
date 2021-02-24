@@ -1,1 +1,1 @@
-# - Maintenance du service
+# Maintenance du service
