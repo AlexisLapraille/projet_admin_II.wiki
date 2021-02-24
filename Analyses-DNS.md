@@ -1,2 +1,2 @@
-# Section Analyse dans le wiki
+# Analyse
 # Schéma réseau de l’entreprise
