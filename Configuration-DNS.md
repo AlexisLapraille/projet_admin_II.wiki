@@ -1,5 +1,5 @@
-# - Gestion des configurations
-# - Configuration du NS
-# - Fichier de Zone
+# Gestion des configurations
+# Configuration du NS
+# Fichier de Zone
 
 (- config avancée)
