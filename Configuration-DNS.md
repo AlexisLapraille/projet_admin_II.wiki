@@ -2,4 +2,4 @@
 # Configuration du NS
 # Fichier de Zone
 
-(- config avancée)
+(Configuration avancée)
