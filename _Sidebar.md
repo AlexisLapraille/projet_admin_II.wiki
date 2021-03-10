@@ -1,7 +1,7 @@
 ## Projet : Projet Admin II
 ### Accueil
 * [Home](https://github.com/AlexisLapraille/projet_admin_II/wiki)
-* [Schema](https://github.com/AlexisLapraille/projet_admin_II/wiki)
+* [Schema](https://github.com/AlexisLapraille/projet_admin_II/wiki/schema)
 ### DNS Public
 * [Analyse](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS)
 * [Configuration](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configuration-DNS)
