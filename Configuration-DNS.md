@@ -4,9 +4,9 @@ Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des 
 
 Voici les fonctionnalités qui fonctionnent :
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- ...
+- 
+- 
+- 
 
 Ne fonctionnent pas :
 
