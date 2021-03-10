@@ -4,7 +4,7 @@
 
 # (Configuration avancée)
 
- {| class="wikitable alternance center"
+ | class="wikitable alternance center"
  |+ Titre
  |-
  |
@@ -26,4 +26,4 @@
  | Donnée 3A
  | Donnée 3B
  | Donnée 3C
- |}
+ |
