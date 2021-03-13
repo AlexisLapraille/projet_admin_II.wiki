@@ -1,5 +1,5 @@
 # Besoins techniques
-
+* le client a besoin d'être assurer qu'il puisse posséder un accès au service interne et externe (du réseau d'entreprise) 
 * Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web).
 (Au niveau des employés, il est intéressant que vous proposiez un plan
 d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP
