@@ -5,6 +5,8 @@
 - Supprimer :
 - Modifier :
 ## Mise à jour
+apt-get update
+apt-get upgrade
 ## Troubleshooting
 - Chemin des logs : "/var/log"
 - Voir tout les logs : ls
