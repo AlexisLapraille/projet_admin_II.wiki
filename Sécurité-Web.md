@@ -1,7 +1,8 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités 
 - `Attaques DOS`, Denial Of Service Attack : 
-- `Injections de code` : 
+- `SQL Injections` : 
+- `Scripts XSS (Cross-Site Scripting)` : 
 - `Contrôle d'accès cassé` : 
 - `Vol des sessions` : 
 
