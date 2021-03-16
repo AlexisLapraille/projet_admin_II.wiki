@@ -34,6 +34,7 @@ En discution
 2. Docker : 
 
 http://guillaume-cortes.fr/serveur-nginx-debian-9/
+https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/
 
 
 
