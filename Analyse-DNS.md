@@ -1,11 +1,8 @@
 # Besoins techniques
 * le client a besoin d'être assurer que ces employés possèdent un accès au service interne et externe (du réseau d'entreprise) depuis leur poste de travail. 
-(Au niveau des employés, il est intéressant que vous proposiez un plan
-d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP
-des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web)
+
 * le client a besoin que le contrôle du Traffic web soit possible grâce a un service de gestion d'identité pour l'utilisation des services internes.
-(Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du traffic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des
-employés pour l’utilisation des services internes.)
+
 
 # Identification et comparaison des solutions possibles
 
