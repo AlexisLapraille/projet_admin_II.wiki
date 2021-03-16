@@ -1,7 +1,8 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités
 - `Attaques DOS`
-- `Injections`
+- `Injections de code`
+- `Contrôle d'accès cassé`
 - `Vol des sessions`
 
 
