@@ -7,6 +7,13 @@
 _NB : "Le code source de ces trois sites est préexistant, il s’agit d’un site statique en HTML/CSS pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le site de vente en ligne."_
 
 
-## Solutions possibles
+## Solutions possibles et comparatifs
+- Apache, Ngnix, Tomcat, NodeJs, Lighttpd. Il existe plein d'offres différentes pour ce qui est des serveurs Web. Je vais surtout me concentrer sur deux d'entre eux.
+
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/comparatifApNg.PNG)
+
+https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
+https://kinsta.com/fr/blog/nginx-vs-apache/
+
 
 
