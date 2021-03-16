@@ -1,6 +1,8 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités
-
+- Injections
+- Attaques DOS
+- Vol des sessions
 
 
 ## Contre-mesures possibles
