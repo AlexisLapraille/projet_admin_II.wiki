@@ -16,9 +16,12 @@ https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml#:~:text=Il%20exi
 1. Limiter le cache
 1. Vérifier que le cache ne garde pas les enregistrements additionnels.
 
+
 ## Contre-mesures mise en place (+justification)
 
-- Mises à jour régulières, au cas où des failles sont découvertes sur des versions précedentes
+- Mises à jour régulières, au cas où des failles sont découvertes sur des versions précédentes
+- Modifier l'allow-query du fichier named.conf.options pour limiter les requêtes autorisées
+
 (rien de plus pour l'instant (vps down))
 
 ## Configuration des contre-mesures mises en places
