@@ -17,7 +17,7 @@ https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml#:~:text=Il%20exi
 1. Vérifier que le cache ne garde pas les enregistrements additionnels.
 
 
-## Contre-mesures mise en place (+justification)
+## Contre-mesures mise en place et justifications    
 
 - Mises à jour régulières, au cas où des failles sont découvertes sur des versions précédentes
 - Modifier l'allow-query du fichier named.conf.options pour limiter les requêtes autorisées
@@ -25,6 +25,10 @@ https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml#:~:text=Il%20exi
 (rien de plus pour l'instant (vps down))
 
 ## Configuration des contre-mesures mises en places
+
+- Modifier directiement le fichier de zone dans un éditeur de texte :     
+"allow-query { .... }"
+
 # Sécurisation du service
 ## Implémentation de DNSSec
 ## Pas de transfert de zone autorisé
