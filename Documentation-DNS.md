@@ -1,15 +1,25 @@
+
 # Maintenance du service
 ## Organisation des configurations
 - Tout les fichiers de configurations du DNS se situent dans le répertoire **etc**
 1. named.conf
 1. named.conf.local
 1. named.conf.option
-1. named.conf.default-zones
+1. named.conf.default_zones
+
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/organisationBind.PNG)
 
 ## Commande utiles pour le service DNS
-- Ajouter :
-- Supprimer :
-- Modifier :
+**Ajouter**  
+- Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer          
+_commande : "nom serveur" IN "type d'adresse" "ip"_
+
+**Supprimer**
+- Suppression d'un serveur : il faut retirer la ligne qui concerne le serveur dans le fichier de zone et redémarrer     
+ 
+**Modifier**
+- Modifier un serveur : modifier la ligne qui concerne le serveur dans le fichier de zone et redémarrer      
+
 ## Mise à jour
 - apt-get update
 - apt-get upgrade
