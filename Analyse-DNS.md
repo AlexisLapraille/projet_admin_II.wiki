@@ -19,7 +19,7 @@
 
 ## Comparatif (non finalisé)
 
-| A | B | C |
+|Bind9| Dnsmasq | PowerDNS |
 |:-:|:-:|:-:|
 | D | E | F |
 ## Choix, descriptif précis et justification de la solution
