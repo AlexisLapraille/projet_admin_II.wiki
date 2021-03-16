@@ -1,9 +1,9 @@
 # Analyse de la sécurité
-## Risques et Vulnérabilités
-- `Attaques DOS`
-- `Injections de code`
-- `Contrôle d'accès cassé`
-- `Vol des sessions`
+## Risques et Vulnérabilités 
+- `Attaques DOS` : 
+- `Injections de code` : 
+- `Contrôle d'accès cassé` : 
+- `Vol des sessions` : 
 
 
 ## Contre-mesures possibles
