@@ -16,15 +16,22 @@ https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-3984085
 https://kinsta.com/fr/blog/nginx-vs-apache/
 
 ## Solution choisie
-??
+
+En discution
 
 ## Configuration/Implémentation
 
-Apache : 
+**Apache ** 
+1. Serveur Debian :
+apt install apache
 
+2. Docker :
 
-Ngnix : 
-apt install nginx
+**Ngnix** 
+1. Serveur Debian :
+- apt install nginx
+
+2. Docker : 
 
 http://guillaume-cortes.fr/serveur-nginx-debian-9/
 
