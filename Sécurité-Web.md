@@ -1,8 +1,8 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités
-- Attaques DOS
-- Injections
-- Vol des sessions
+- 'Attaques DOS'
+- 'Injections'
+- 'Vol des sessions'
 
 
 ## Contre-mesures possibles
