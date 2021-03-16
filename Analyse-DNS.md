@@ -8,7 +8,10 @@
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-*
+* Mise en place de bind 
+* Mise en place d'un Dnsmasq
+* Mise ne place d'un powerDNS
+
 
 ## Comparatif (non finalisé)
 
