@@ -1,6 +1,6 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités 
-- `Attaques DOS` : 
+- `Attaques DOS`, Denial Of Service Attack : 
 - `Injections de code` : 
 - `Contrôle d'accès cassé` : 
 - `Vol des sessions` : 
