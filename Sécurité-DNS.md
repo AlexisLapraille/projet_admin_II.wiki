@@ -29,8 +29,13 @@ https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml#:~:text=Il%20exi
 - Modifier directiement le fichier de zone dans un éditeur de texte :     
 "allow-query { .... }"
 
+
+
 # Sécurisation du service
 ## Implémentation de DNSSec
+à venir
 ## Pas de transfert de zone autorisé
+à venir
 ## Passe le test d'un outils de vérification
 (https://mxtoolbox.com/SuperTool.aspx)
+à venir
