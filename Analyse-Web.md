@@ -23,7 +23,7 @@ En discution
 
 **Apache ** 
 1. Serveur Debian :
-apt install apache
+- apt install apache
 
 2. Docker :
 
