@@ -21,7 +21,7 @@ En discution
 
 ## Configuration/Implémentation
 
-**Apache ** 
+**Apache** 
 1. Serveur Debian :
 - apt install apache
 
