@@ -29,3 +29,6 @@ _commande : "nom serveur" IN "type d'adresse" "ip"_
 - Afiicher un log : cat "xxx.log"
 ## Erreur fréquentes
 - (type d'erreur) -> (solution/comment les corriger)
+
+
+Alexis Lapraille
