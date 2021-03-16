@@ -15,5 +15,21 @@ _NB : "Le code source de ces trois sites est préexistant, il s’agit d’un si
 https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
 https://kinsta.com/fr/blog/nginx-vs-apache/
 
+## Solution choisie
+??
+
+## Configuration/Implémentation
+
+Apache : 
+
+
+Ngnix : 
+apt install nginx
+
+http://guillaume-cortes.fr/serveur-nginx-debian-9/
+
+
+
+
 
 
