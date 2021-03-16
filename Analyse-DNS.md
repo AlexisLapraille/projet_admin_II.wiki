@@ -8,7 +8,7 @@
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-* Mise en place de bind 
+* Mise en place de BIND9
 * Mise en place d'un Dnsmasq
 * Mise ne place d'un powerDNS
 
@@ -16,7 +16,9 @@
 ## Comparatif (non finalisé)
 
 ## Choix, descriptif précis et justification de la solution
-BIND 
+Notre groupe a décidé d'implémenter le logiciel BIND9
+
+
 
 ## Eléments de configuration
 
