@@ -4,11 +4,11 @@
 
 - `SQL Injections` : Type de stratégie que les pirates peuvent utiliser pour s'approprier les codes du site web d'une victime. Le but étant d'injecter le codes SQL de la victime dans son propre flux de données, ils modifient donc les demandes SQL. Ils ne peuvent pas avoir l'accès direct à la base de données mais ils peuvent faire des requêtes sur le serveur web et serveur va donc faire des requêtes à la base de données. C'est grâce çà cela qu'ils peuvent donner de mauvaises informations au serveur web et au serveur SQL, pour enfin obtenir des informations depuis la base de données.
 
-- `Scripts XSS (Cross-Site Scripting)` : Attaque par injection de code du coté utilisateur. Le but de l'attaquant est d'exécuter des scripts malveillants dans le navigateur web en dissimulant du code malveillant dans l'application web ou dans une page web. L'attaque se produit lorsqu'une personne consulte la page ou l'application web qui exécute le code malveillant.
-
 - `Contrôle d'accès cassé` : Le contrôle d'accès sert à gérer l'accès à certains contenus en fonction de l'utilité. Le problème est qu'il faut mettre en place un mécanisme de contrôle d'accès fiable car cela pourrait entrainer des failles de sécurité que les pirates informatiques peuvent exploiter, jusqu'à prendre en charge l'administration du site web.
 
 - `Vol des sessions` : Le danger principal repose sur le fait que l'échange entre le client et le fournisseur ne soit pas crypté. Le risques est donc que la personne qui "écoute" peut facilement intercepter les informations et se faire passer pour le client.
+
+- `Scripts XSS (Cross-Site Scripting)` : Attaque par injection de code du coté utilisateur. Le but de l'attaquant est d'exécuter des scripts malveillants dans le navigateur web en dissimulant du code malveillant dans l'application web ou dans une page web. L'attaque se produit lorsqu'une personne consulte la page ou l'application web qui exécute le code malveillant.
 
 
 ## Contre-mesures possibles
