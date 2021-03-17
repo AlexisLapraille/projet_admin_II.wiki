@@ -8,7 +8,7 @@ _NB : "Le code source de ces trois sites est préexistant, il s’agit d’un si
 
 
 ## Solutions possibles et comparatifs
-- Apache, Ngnix, Tomcat, NodeJs, Lighttpd. Il existe plein d'offres différentes pour ce qui est des serveurs Web. Je vais surtout me concentrer sur deux d'entre eux.
+- Apache, Nginx, Tomcat, NodeJs, Lighttpd. Il existe plein d'offres différentes pour ce qui est des serveurs Web. Je vais surtout me concentrer sur deux d'entre eux.
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/comparatifApNg.PNG)
 
@@ -18,7 +18,7 @@ https://kinsta.com/fr/blog/nginx-vs-apache/
 
 ## Solution choisie
 
-Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. Faisant partie d'une suite de logiciel appelée LAMP (Linux Apache MySql Php) il nous parait encore plus adéquat.
+Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. Faisant partie d'une suite de logiciel appelée LAMP (Linux Apache MySql Php) il nous parait encore plus adéquat. L'avantage de la documentation poussée et de sa popularité joue un rôle primordial dans notre choix de laisser tomber Nginx.
 
 ## Configuration/Implémentation
 
