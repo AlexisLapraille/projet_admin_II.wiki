@@ -19,7 +19,7 @@
 
 
 ## Contre-mesures mise en place et justifications    
-1. Mettre en œuvre les différentes contre-mesures possibles
+à venir
 
 
 ## Configuration des contre-mesures mises en places
