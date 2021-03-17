@@ -4,7 +4,34 @@
 - Tout les fichiers de configurations du DNS se situent dans le répertoire **etc**
 1. named.conf : Ce fichier est le fichier de configuration principal du serveur DNS.
 
-_exemple d'un fichier named.conf_             
+_exemple d'un fichier named.conf_      
+```
+// Gérer les acls
+acl internals { 127.0.0.0/8; 192.168.0.0/24; };
+
+// Charger les options
+include "/etc/bind/named.conf.options";
+
+// Déclaration de la clef TSIG utilisée pour la mise à jour dynamique
+include "/etc/bind/ns-example-com_rndc-key";
+
+// Configurer le canal de communication pour administrer BIND9 avec rndc
+// Par défaut, la clef est située dans le fichier rndc.key et utilisée par
+// rndc et bind9 sur localhost
+controls {
+        inet 127.0.0.1 port 953 allow { 127.0.0.1; };
+};
+
+// prime the server with knowledge of the root servers
+zone "." {
+        type hint;
+        file "/etc/bind/db.root";
+};
+
+
+include "/etc/bind/named.conf.default-zones";
+include "/etc/bind/named.conf.local";
+```       
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf-exemple.PNG)
 
 
