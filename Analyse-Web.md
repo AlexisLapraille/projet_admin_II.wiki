@@ -18,7 +18,7 @@ https://kinsta.com/fr/blog/nginx-vs-apache/
 
 ## Solution choisie
 
-Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache.
+Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. Faisant partie d'une suite de logiciel appelée LAMP (Linux Apache MySql Php) il nous parait encore plus adéquat.
 
 ## Configuration/Implémentation
 
