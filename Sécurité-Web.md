@@ -4,9 +4,9 @@
 
 - `SQL Injections` : 
 
-- `Scripts XSS (Cross-Site Scripting)` : 
+- `Scripts XSS (Cross-Site Scripting)` : C'est une attaque par injection de code du coté utilisateur. Le but de l'attaquant est d'exécuter des scripts malveillants dans le navigateur web en dissimulant du code malveillant dans l'application web ou dans une page web. L'attaque se produit lorsqu'une personne consulte la page ou l'application web qui exécute le code malveillant.
 
-- `Contrôle d'accès cassé` : 
+- `Contrôle d'accès cassé` : Le contrôle d'accès sert à gérer l'accès à certains contenus en fonction de l'utilité. Le problème est qu'il faut mettre en place un mécanisme de contrôle d'accès fiable car cela pourrait entrainer des failles de sécurité que les pirates informatiques peuvent exploiter, jusqu'à prendre en charge l'administration du site web.
 
 - `Vol des sessions` : Le danger principal repose sur le fait que l'échange entre le client et le fournisseur ne soit pas crypté. Le risques est donc que la personne qui "écoute" peut facilement intercepter les informations et se faire passer pour le client.
 
