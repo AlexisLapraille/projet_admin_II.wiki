@@ -32,5 +32,5 @@
 * [Configuration](https://github.com/AlexisLapraille/projet_admin_II/wiki/Configuration-Prototype)
 * [Documentation](https://github.com/AlexisLapraille/projet_admin_II/wiki/Documentation-Prototype)
 * [Sécurité](https://github.com/AlexisLapraille/projet_admin_II/wiki/S%C3%A9curit%C3%A9-Prototype)
-#### Bibliographie
+### Bibliographie
 * [Sources](https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie)
