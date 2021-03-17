@@ -23,22 +23,22 @@
 
 
 ## Configuration des contre-mesures mises en places
-
+à venir
 
 
 # Sécurisation du service
 ## Protection des fichiers des sites web
-
+à venir
 
 
 ## Accessibilité base de données
-
+à venir
 
 
 ## Permission d'accès du serveur web à la base de données
-
+à venir
 
 
 ## Sécurisation des formulaires du site
-
+à venir
 
