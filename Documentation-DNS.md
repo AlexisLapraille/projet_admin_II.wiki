@@ -52,5 +52,5 @@ _commande : "nom serveur" IN "type d'adresse" "ip"_
 ## Erreur fréquentes
 - (type d'erreur) -> (solution/comment les corriger)
 
-
+https://wiki.debian.org/fr/Bind9#Disposition_r.2BAOk-seau
 Alexis Lapraille
