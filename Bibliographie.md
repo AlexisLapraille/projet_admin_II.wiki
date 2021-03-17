@@ -1,7 +1,7 @@
 ### DNS
 
 
-### Serveur Web
+### Web Public
 
 
 ### Réseau Interne
