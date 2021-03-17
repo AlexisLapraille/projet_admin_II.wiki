@@ -22,16 +22,13 @@ Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Ap
 ## Configuration/Implémentation
 
 **Apache** 
-1. Serveur Debian :
-- apt install apache
+- Serveur Debian
+1. Mise à jour : apt-get update et apt-get upgrade
+1. Installer Apache : apt-get install apache2
 
-2. Docker :
+(- Docker :)
 
-(**Ngnix**)
-1. Serveur Debian :
-- apt install nginx
 
-2. Docker : 
 
 http://guillaume-cortes.fr/serveur-nginx-debian-9/
 https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/
