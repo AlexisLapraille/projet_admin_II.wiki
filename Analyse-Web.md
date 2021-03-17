@@ -12,7 +12,8 @@ _NB : "Le code source de ces trois sites est préexistant, il s’agit d’un si
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/comparatifApNg.PNG)
 
-https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
+src        
+https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm         
 https://kinsta.com/fr/blog/nginx-vs-apache/
 
 ## Solution choisie
@@ -29,8 +30,8 @@ Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Ap
 (- Docker :)
 
 
-
-http://guillaume-cortes.fr/serveur-nginx-debian-9/
+src       
+http://guillaume-cortes.fr/serveur-nginx-debian-9/        
 https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/
 
 
