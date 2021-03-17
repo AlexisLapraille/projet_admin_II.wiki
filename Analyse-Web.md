@@ -35,11 +35,10 @@ Arborescence
 
 **ports.conf** est toujours inclus à partir du fichier de configuration principal. Il est utilisé pour déterminer les ports d'écoute pour les connexions entrantes, et ce fichier peut être personnalisé à tout moment.
 
+--------------------------------------------------------------------------------------
 
-(- Docker :)
 
-
-src       
+**sources  **     
 http://guillaume-cortes.fr/serveur-nginx-debian-9/        
 https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/          
 http://www.ocean.fsu.edu/
