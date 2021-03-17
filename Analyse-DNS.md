@@ -21,9 +21,9 @@
 
 |Bind9| Dnsmasq | PowerDNS |
 |:-:|:-:|:-:|
-| D | E | F |
-| D | E | F |
-| D | E | F |
+| documentation complète  | documentation normal | documentation legère |
+| très utilisé (70%) | moyennement utilisé | peu utilisé |
+| toutes les fonctionnalité dns  | E | F |
 ## Choix, descriptif précis et justification de la solution
 Notre groupe a décidé d'implémenter le logiciel BIND9
 
