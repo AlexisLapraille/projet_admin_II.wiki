@@ -37,24 +37,31 @@ include "/etc/bind/named.conf.local";
 
 _exemple_   
 ```
-// be authoritative for the localhost forward and reverse zones, and for
-// broadcast zones as per RFC 1912
-zone "localhost" {
+// Gérer les fichiers de logs
+include "/etc/bind/named.conf.log";
+
+// Gestion du domaine example.com
+// ------------------------------
+//  - Le serveur est défini comme maître sur ce domaine
+//  - Il n'y a aucun forwarder pour ce domaine car nous avons la main mise dessus.
+//    Pour tous les autres domaines, nous utiliserons le forwarder mentionné dans *named.conf.options*
+//  - Les entrees sur le domaine peuvent être ajoutées dynamiquement avec le clef ns-example-com_rndc-key
+zone "example.com" {
         type master;
-        file "/etc/bind/db.local";
+        file "/var/cache/bind/db.example.com";
+        forwarders {};
+        allow-update { key ns-example-com_rndc-key; };
 };
-zone "127.in-addr.arpa" {
+zone "0.168.192.in-addr.arpa" {
         type master;
-        file "/etc/bind/db.127";
+        file "/var/cache/bind/db.example.com.inv";
+        forwarders {};
+        allow-update { key ns-example-com_rndc-key; };
 };
-zone "0.in-addr.arpa" {
-        type master;
-        file "/etc/bind/db.0";
-};
-zone "255.in-addr.arpa" {
-        type master;
-        file "/etc/bind/db.255";
-};
+
+// Consider adding the 1918 zones here, if they are not used in your
+// organization
+include "/etc/bind/zones.rfc1918";
 ```       
 
 3. **named.conf.option** : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
