@@ -35,8 +35,27 @@ include "/etc/bind/named.conf.local";
 
 2. named.conf.local : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
 
-_exemple_          
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf.local-exemple.PNG)
+_exemple_   
+```
+// be authoritative for the localhost forward and reverse zones, and for
+// broadcast zones as per RFC 1912
+zone "localhost" {
+        type master;
+        file "/etc/bind/db.local";
+};
+zone "127.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.127";
+};
+zone "0.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.0";
+};
+zone "255.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.255";
+};
+```       
 
 3. named.conf.option : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
 
