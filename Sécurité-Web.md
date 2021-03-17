@@ -13,7 +13,7 @@
 
 ## Contre-mesures possibles
 1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
-2. Désactiver le support HTTP TRACE sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
+2. Désactiver le support HTTP TRACE (HTPP request/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
 3. Mécanisme de contrôle d'accès fiable.
 4. Mettre en place un échange crypté entre client et web service.
 
