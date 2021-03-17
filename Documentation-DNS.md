@@ -1,5 +1,5 @@
 
-# Maintenance du service
+# Documentation DNS
 ## Organisation des configurations
 - Tout les fichiers de configurations du DNS se situent dans le répertoire **etc**
 1. named.conf : Ce fichier est le fichier de configuration principal du serveur DNS.
