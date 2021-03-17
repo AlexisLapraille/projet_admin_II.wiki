@@ -28,6 +28,9 @@ Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Ap
 1. Installer Apache : apt-get install apache2
 1. Redémarrer le service : /etc/init.d/apache2 restart
 
+Arborescence     
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/arborescence_apache2.PNG)
+
 (- Docker :)
 
 
