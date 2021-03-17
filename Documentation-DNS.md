@@ -106,9 +106,27 @@ options {
 4. **named.conf.default_zones**
 
 
-_exemple_          
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf.default_zones-exemple.PNG)
-
+_exemple_      
+```       
+// be authoritative for the localhost forward and reverse zones, and for
+// broadcast zones as per RFC 1912
+zone "localhost" {
+        type master;
+        file "/etc/bind/db.local";
+};
+zone "127.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.127";
+};
+zone "0.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.0";
+};
+zone "255.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.255";
+};  
+```
 
 
 **Arborescence**
