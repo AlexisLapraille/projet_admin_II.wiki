@@ -17,7 +17,7 @@ https://kinsta.com/fr/blog/nginx-vs-apache/
 
 ## Solution choisie
 
-En discution
+Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache.
 
 ## Configuration/Implémentation
 
@@ -27,7 +27,7 @@ En discution
 
 2. Docker :
 
-**Ngnix** 
+(**Ngnix**)
 1. Serveur Debian :
 - apt install nginx
 
