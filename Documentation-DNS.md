@@ -7,13 +7,15 @@
 _exemple d'un fichier named.conf_
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf-exemple.PNG)
 
-1. named.conf.local
-1. named.conf.option : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
+2. named.conf.local : 
+3. named.conf.option : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
 
 _exemple_
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf.option-exemple.PNG)
 
-1. named.conf.default_zones
+4. named.conf.default_zones
+_exemple_
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf.default_zones-exemple.PNG)
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/organisationBind.PNG)
 
