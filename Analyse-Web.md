@@ -26,6 +26,7 @@ Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Ap
 - Serveur Debian
 1. Mise à jour : apt-get update et apt-get upgrade
 1. Installer Apache : apt-get install apache2
+1. Redémarrer le service : /etc/init.d/apache2 restart
 
 (- Docker :)
 
