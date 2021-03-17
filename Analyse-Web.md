@@ -38,7 +38,7 @@ Arborescence
 --------------------------------------------------------------------------------------
 
 
-**sources  **     
+**sources**           
 http://guillaume-cortes.fr/serveur-nginx-debian-9/        
 https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/          
 http://www.ocean.fsu.edu/
