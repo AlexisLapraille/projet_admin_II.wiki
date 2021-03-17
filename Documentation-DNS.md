@@ -32,8 +32,6 @@ zone "." {
 include "/etc/bind/named.conf.default-zones";
 include "/etc/bind/named.conf.local";
 ```       
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/named.conf-exemple.PNG)
-
 
 2. named.conf.local : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
 
