@@ -23,7 +23,10 @@
 |:-:|:-:|:-:|
 | documentation complète  | documentation normal | documentation legère |
 | très utilisé (70%) | moyennement utilisé | peu utilisé |
-| toutes les fonctionnalité dns  | E | F |
+| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
+| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
+| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
+| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
 ## Choix, descriptif précis et justification de la solution
 Notre groupe a décidé d'implémenter le logiciel BIND9
 
