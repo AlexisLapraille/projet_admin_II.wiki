@@ -31,12 +31,18 @@ Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Ap
 Arborescence     
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/arborescence_apache2.PNG)
 
+**apache2.conf** est le fichier de configuration principal. Il rassemble les éléments en incluant tous les fichiers de configuration restants lors du démarrage du serveur Web.      
+
+**ports.conf** est toujours inclus à partir du fichier de configuration principal. Il est utilisé pour déterminer les ports d'écoute pour les connexions entrantes, et ce fichier peut être personnalisé à tout moment.
+
+
 (- Docker :)
 
 
 src       
 http://guillaume-cortes.fr/serveur-nginx-debian-9/        
-https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/
+https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/          
+http://www.ocean.fsu.edu/
 
 
 
