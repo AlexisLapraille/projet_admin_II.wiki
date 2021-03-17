@@ -8,7 +8,7 @@
 
 - `Vol des sessions` : Le danger principal repose sur le fait que l'échange entre le client et le fournisseur ne soit pas crypté. Le risques est donc que la personne qui "écoute" peut facilement intercepter les informations et se faire passer pour le client.
 
-- `Scripts XSS (Cross-Site Scripting)` : Attaque par injection de code du coté utilisateur. Le but de l'attaquant est d'exécuter des scripts malveillants dans le navigateur web en dissimulant du code malveillant dans l'application web ou dans une page web. L'attaque se produit lorsqu'une personne consulte la page ou l'application web qui exécute le code malveillant.
+- `Scripts XSS (Cross-Site Scripting)` : Attaque par injection de code du coté utilisateur. Le but de l'attaquant est d'exécuter des scripts malveillants dans le navigateur web en dissimulant du code malveillant dans l'application web ou dans une page web. L'attaque se produit lorsqu'une personne consulte la page ou l'application web qui exécute le code malveillant. (ATTENTION : plus coté programmeur)
 
 
 ## Contre-mesures possibles
