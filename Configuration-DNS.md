@@ -13,6 +13,3 @@ Ne fonctionnent pas :
 
 - Fonctionnalité X : Accès refusés aux clients internes. Message de log : <..... >. Pistes suivies : <........ >
 
-# Troubleshooting
-
-Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l` 
