@@ -17,6 +17,10 @@ Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des 
 
 Voici les fonctionnalités qui fonctionnent :
 
+# Troubleshooting
+
+Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l` 
+
 - 
 - 
 - 
