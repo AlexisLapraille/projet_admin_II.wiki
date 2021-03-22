@@ -27,6 +27,6 @@ Ils ont organisés de la manière suivante :
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
+En cas de dysfonctionnement :
 * vérifier la connexion entre deux entités à l'aide de la commande : `ping`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
