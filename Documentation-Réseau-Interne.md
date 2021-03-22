@@ -11,17 +11,6 @@ Ils ont organisés de la manière suivante :
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'un nouvel utilisateur
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-<Liste des commandes avec explication de chaque étape>
 
 # Troubleshooting
 
