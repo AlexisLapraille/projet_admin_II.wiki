@@ -39,5 +39,6 @@ BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé
 
 
 ## Eléments de configuration
-* apache
-
+1. Création d'un conteneur Docker
+2. Configuration de BIND9
+3. ...
