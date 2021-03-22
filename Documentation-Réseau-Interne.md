@@ -29,10 +29,4 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
-## Erreurs fréquentes
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX => La page demandée ne s'affiche pas
-- ...
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
