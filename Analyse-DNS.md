@@ -21,6 +21,7 @@ source : https://fr.wikipedia.org/wiki/Dnsmasq#:~:text=Dnsmasq%20est%20un%20serv
 * Mise ne place d'un powerDNS
 >PowerDNS est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL
 
+source : https://fr.wikipedia.org/wiki/PowerDNS
 ## Comparatif (non finalisé)
 
 |Bind9| Dnsmasq | PowerDNS |
