@@ -29,9 +29,8 @@ source : https://fr.wikipedia.org/wiki/PowerDNS
 | documentation complète  | documentation normal | documentation legère |
 | très utilisé (70%) | moyennement utilisé | peu utilisé |
 | toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
-| serveur autoritaire |   | fonctionne sur l'environnement Unix |
-| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
-| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
+| serveur autoritaire |  pas de serveur autoritaire | pas de serveur autoritaire |
+| Résolveur récursif  | pas de résolveur récursif | pas de résolveur récursif |
 ## Choix, descriptif précis et justification de la solution
 Notre groupe a décidé d'implémenter le logiciel BIND9
 BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé et est totalement open source. Possédant une grande stabilité, une gestion des adresses IPv6. Une large communauté et d'une documentation complète et efficace. De plus, il est très sécurisé 
