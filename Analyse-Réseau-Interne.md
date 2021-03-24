@@ -8,3 +8,5 @@
 ## Solutions Possibles
 
 ## Solutions choisies + Justification
+
+## Etapes de configurations
