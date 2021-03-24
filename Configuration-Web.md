@@ -28,3 +28,5 @@ Ne fonctionnent pas :
 # Troubleshooting
 
 Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l` 
+systemctl status apache
+
