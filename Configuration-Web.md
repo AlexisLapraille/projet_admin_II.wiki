@@ -19,7 +19,8 @@ source: https://openclassrooms.com/fr/courses/857447-apprenez-le-fonctionnement-
 
 Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l` 
 * systemctl status apache =  si le serveur est running
-* 
+* journalctl = observer les logs
+* apachectl = check les configuration d'apache
 
 
 source : https://www.ibm.com/support/knowledgecenter/SS8JB4_19.x/com.ibm.wbpm.wle.editor.doc/topics/web_service_security_I_copy.html?origURL=SS8JB4_18.0.0/com.ibm.wbpm.wle.editor.doc/topics/web_service_security_I_copy.html
