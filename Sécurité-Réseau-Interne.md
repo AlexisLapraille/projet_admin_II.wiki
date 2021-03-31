@@ -1,7 +1,7 @@
 # Analyse de la sécurité
 
 ## les différentes attaques possible 
-Les attaques DNS:
+### Les attaques DNS:
 * Les attaques par amplifications DNS (DDOS mais ne touche pas le système du DNS):
 > Le but est de surcharger la cible et de ralentir ou de l’écraser. Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime.
 * Les attaques DNS (DDOS vise le système du DNS):
