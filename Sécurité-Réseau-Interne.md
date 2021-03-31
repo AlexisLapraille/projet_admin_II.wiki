@@ -7,7 +7,8 @@
 * Les attaques DNS (DDOS vise le système du DNS):
 > Une attaque DDoS réussie contre un serveur DNS peut provoquer une panne, ce qui rend les utilisateurs incapables de naviguer sur le Web
 * Les attaques DNS Cache Poisoning and Spoofing :
-
+> L’empoisonnement DNS survient lorsque l’un de ces caches est compromis.
+> En exploitant le système de mise en cache DNS.
 
 
 # Sécurisation du service
