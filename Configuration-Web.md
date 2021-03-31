@@ -11,7 +11,7 @@
 5. Lancer l'image.
 `docker run -t -d -p 80:80 [id] `
 
-
+* creation d'un virtualhost
 
 # Troubleshooting
 
