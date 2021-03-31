@@ -23,4 +23,4 @@ Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l`
 * apachectl = check les configuration d'apache
 
 
-source : https://www.ibm.com/support/knowledgecenter/SS8JB4_19.x/com.ibm.wbpm.wle.editor.doc/topics/web_service_security_I_copy.html?origURL=SS8JB4_18.0.0/com.ibm.wbpm.wle.editor.doc/topics/web_service_security_I_copy.html
+source : https://www.digitalocean.com/community/tutorials/how-to-troubleshoot-common-apache-errors
