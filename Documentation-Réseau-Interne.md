@@ -19,3 +19,5 @@ Ils ont organisés de la manière suivante :
 En cas de dysfonctionnement :
 * vérifier la connexion entre deux entités à l'aide de la commande : `ping`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
+* vérifier si les ports sont bien ouvert : `nmap`
+*
