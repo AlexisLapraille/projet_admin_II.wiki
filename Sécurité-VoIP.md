@@ -7,11 +7,16 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 
 - `Attaques DoS`, Déni de service : Cette attaque a pour but de surcharger le système d'appels. Les hackers mettent en place un processus automatique, qui va appeler sans cesse le système, et raccrocher. La ligne devient trop occupée pour accepter d’autres appels. 
 
+- `Les écoutes non autorisées` : Cette attaque est basée sur le fait qu'un fraudeur va rejoindre un appel non crypté pendant sa transmission, pour pouvoir récupérer des informations. Ce type d’attaque est souvent utilisée pour le vol d’identité : sans cryptage des appels, toutes les informations sensibles sont susceptibles d’être dévoilées, notamment lors des appels du support client (noms, dates de naissance, ...).
+
 - `` :
 
 ## Contre-mesures possibles
 1. Le SBC ou Session Border Controller, permet d’acheminer et de contrôler les communications selon des règles établies en amont. Il gère le trafic, afin qu’il ne soit jamais sur-sollicité. 
-2.
+2. Crypter les données et les voix des appels VoIP :
+-- TLS (Transport Layer Security)
+-- SRTP (Secure Real-Time Transport Protocol)
+-- VPN (Virtual Private Network)
 
 
 ## Contre-mesures mise en place et justifications    
