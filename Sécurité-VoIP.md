@@ -16,9 +16,13 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 ## Contre-mesures possibles
 1. Le SBC ou Session Border Controller, permet d’acheminer et de contrôler les communications selon des règles établies en amont. Il gère le trafic, afin qu’il ne soit jamais sur-sollicité. 
 2. Crypter les données et les voix des appels VoIP :
+
     - `TLS` (Transport Layer Security), cela permet de sécuriser le trafic entrant et sortant entre les personnes appelées.
+
     - `SRTP` (Secure Real-Time Transport Protocol), cela permet de crypter les paquets de données transmis pendant l’appel pour que les fraudeurs ne puissent pas les décrypter.
+
     - `VPN` (Virtual Private Network), cela permet de fournir un tunnel sécurisé et crypté, qui permet d’envoyer et recevoir de la donnée en toute sécurité.
+
 3. Faire des listes de numéros autorisés ou non. 
 4. Le Test de Turing permet aussi d'identifier les appels de personnes réelles et les appels logiciels qui génèrent des spams.
 
