@@ -11,7 +11,7 @@
 |:-:|:-:|:-:|
 | documentation complète  | documentation légère | documentation normale |
 | très utilisé (70%) | peu utilisé | moyennement utilisé |
-| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
+| toutes les fonctionnalité DNS  | fonctionne sur l'environnement Unix  |  |
 | serveur autoritaire |  pas de serveur autoritaire | pas de serveur autoritaire |
 | Résolveur récursif  | pas de résolveur récursif | pas de résolveur récursif |
 ## Solutions choisies + Justification
