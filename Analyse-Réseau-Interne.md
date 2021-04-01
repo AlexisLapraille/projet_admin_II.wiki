@@ -31,6 +31,7 @@
 | Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
 ## Solutions choisies + Justification
 
-BIND peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
+Notre groupe a décidé d'implémenter le logiciel Bind9.
+Bind9 peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 
 ## Etapes de configurations
