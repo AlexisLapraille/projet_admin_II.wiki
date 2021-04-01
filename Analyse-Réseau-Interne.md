@@ -1,13 +1,13 @@
-# Analyse
-## Besoins techniques
+
+# Besoins techniques
 * Plan d'adressage IP
 * Mise en place d'un serveur SOA interne
 * Mise en place d'un serveur résolveur
 * Mettre en place un contrôle de trafic web généré par les employés
 * Gestion des identités des employés au niveau des services internes
 
-## Solutions Possibles
-### DNS
+# Solutions Possibles
+## DNS
 Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 * Bind9
 > 
@@ -20,7 +20,7 @@ Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 
 * DnsMasq
 > DnsMasq est un petit serveur DNS (cache DNS) qui intègre un serveur DHCP. Peu gourmand en ressources et très simple à configurer, il est bien adapté à une installation sur une solution embarquée telle qu’un routeur ou point d’accès wifi.
-### Comparatif
+## Comparatif
 
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
@@ -29,7 +29,7 @@ Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 | Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  |  |
 | Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
 | Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
-### Web
+## Web
 Les logiciels disponibles pour le web sont : Apache et Nginx
 
 * Apache
@@ -37,7 +37,7 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 * Nginx
 > 
 
-### Comparatif
+## Comparatif
 
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
@@ -46,11 +46,11 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 | Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  |  |
 | Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
 | Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
-## Solutions choisies + Justification
+# Solutions choisies + Justification
 
 Notre groupe a décidé d'implémenter le logiciel Bind9.
 Bind9 peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 
 Il est le serveur DNS le plus utilisé de nos jours et il est totalement open-source. Il est reconnu comme étant un serveur stable et très populaire. De plus, il est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base.
 
-## Etapes de configurations
+# Etapes de configurations
