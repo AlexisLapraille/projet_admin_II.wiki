@@ -32,9 +32,9 @@ Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 ## Web
 Les logiciels disponibles pour le web sont : Apache et Nginx
 
-* Apache
+* `Apache`
 > 
-* Nginx
+* `Nginx`
 > 
 
 ## Comparatif
