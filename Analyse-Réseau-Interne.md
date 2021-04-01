@@ -10,13 +10,7 @@
 > 
 * PowerDNS
 > PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés Unix. PowerDNS propose un grand nombre de backends différents allant des fichiers de zone de style BIND simples aux bases de données relationnelles et aux algorithmes d'équilibrage de charge / de basculement. Un récurseur DNS est également inclus en tant que programme distinct.
-
-> PowerDNS fournit:
-- DNS faisant autorité ('hébergement')
-- Résolution ('mise en cache') DNS
-- Préparation à l'intégration d'entreprise
-- API pour provisionner les zones et les enregistrements
-- Débogage DevTools
+PowerDNS fournit un DNS faisant autorité ('hébergement'), une résolution ('mise en cache') DNS, une préparation à l'intégration d'entreprise, une API pour provisionner les zones et les enregistrements, un débogage DevTools
 PowerDNS sert les données DNS telles qu'elles sont stockées dans des fichiers texte brut, ou dans des bases de données tierces telles que comme MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase.
 
 * Dnsmasq
