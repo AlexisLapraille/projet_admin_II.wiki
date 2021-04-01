@@ -9,16 +9,16 @@
 # Solutions Possibles
 ## DNS
 Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
-* Bind9
+* `Bind9`
 > 
-* PowerDNS
+* `PowerDNS`
 > PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés Unix. PowerDNS propose un grand nombre de backends différents allant des fichiers de zone de style BIND simples aux bases de données relationnelles et aux algorithmes d'équilibrage de charge / de basculement. Un récurseur DNS est également inclus en tant que programme distinct.
 
 > PowerDNS fournit un DNS faisant autorité ('hébergement'), une résolution ('mise en cache') DNS, une préparation à l'intégration d'entreprise, une API pour provisionner les zones et les enregistrements, un débogage DevTools.
 
 > PowerDNS sert les données DNS telles qu'elles sont stockées dans des fichiers texte brut, ou dans des bases de données tierces telles que comme MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase.
 
-* DnsMasq
+* `DnsMasq`
 > DnsMasq est un petit serveur DNS (cache DNS) qui intègre un serveur DHCP. Peu gourmand en ressources et très simple à configurer, il est bien adapté à une installation sur une solution embarquée telle qu’un routeur ou point d’accès wifi.
 ## Comparatif
 
