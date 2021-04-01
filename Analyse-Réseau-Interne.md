@@ -36,7 +36,7 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 * `Apache`
 > Apache est un serveur web open-source et multiplateforme populaire qui est, selon les chiffres, le serveur web le plus populaire qui existe. Comme d’autres serveurs web, Apache gère les aspects en arrière plan de la gestion des fichiers de votre site web pour les visiteurs.
 * `Nginx`
-> 
+> Nginx est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme reverse proxy, cache HTTP, et load balancer (répartition des charges). Nginx surpasse souvent d’autres serveurs web populaires dans les tests de benchmarks, en particulier dans les situations avec un contenu statique et/ou des requêtes simultanées élevées
 
 ## Comparatif Web
 
