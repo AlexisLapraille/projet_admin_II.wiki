@@ -57,5 +57,5 @@ Bind9 peut être utilisé pour exécuter un serveur DNS de mise en cache ou un s
 Il est le serveur DNS le plus utilisé de nos jours et il est totalement open-source. Il est reconnu comme étant un serveur stable et très populaire. De plus, il est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base.
 
 ### Web
-
+Notre groupe a décidé d'utiliser Apache.
 # Etapes de configurations
