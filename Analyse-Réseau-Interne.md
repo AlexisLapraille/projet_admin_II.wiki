@@ -7,7 +7,7 @@
 * Gestion des identités des employés au niveau des services internes
 ## Solutions Possibles
 ### Comparatif
-|Bind9| Dnsmasq | PowerDNS |
+|Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
 | documentation complète  | documentation normal | documentation legère |
 | très utilisé (70%) | moyennement utilisé | peu utilisé |
