@@ -8,7 +8,7 @@
 1.
 2.
 
-# Sécurisation du service
+
 ## Contre-mesures mise en place et justifications    
 à venir
 
@@ -34,4 +34,4 @@
 ## Sécurisation des formulaires du site
 à venir
 
-###### Les [sources](https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie#s%C3%A9curit%C3%A9) pour cette page.
+###### Les [sources](https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie#s%C3%A9curit%C3%A9-1) pour cette page.
