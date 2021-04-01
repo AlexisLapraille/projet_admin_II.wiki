@@ -40,7 +40,7 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 ## Comparatif
 
 |Apache| Nginx |
-|:-:|:-:|:-:|
+|:-:|:-:|
 | Documentation complète  | Documentation légère |
 | Très utilisé (70%) | Peu utilisé |
 | Toutes les fonctionnalité DNS  |
