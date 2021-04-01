@@ -11,7 +11,6 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 
 - `Les appels spams` : Ce sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
 
-- `` :
 
 ## Contre-mesures possibles
 1. Le SBC ou Session Border Controller, permet d’acheminer et de contrôler les communications selon des règles établies en amont. Il gère le trafic, afin qu’il ne soit jamais sur-sollicité. 
