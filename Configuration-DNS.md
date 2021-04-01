@@ -1,7 +1,7 @@
 
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]).
+Toutes les fonctionnalités ont été configurées (cfr [étapes](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS#el%C3%A9ments-de-configuration).
 
 Voici les fonctionnalités qui fonctionnent :
 
