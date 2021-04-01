@@ -5,8 +5,8 @@ Toutes les fonctionnalités ont été configurées (cfr [Etapes de configuration
 
 Voici les fonctionnalités qui fonctionnent :
 
-- 
-- 
+- Installer Bind9
+- Implémenter Bind9
 - 
 
 Ne fonctionnent pas :
