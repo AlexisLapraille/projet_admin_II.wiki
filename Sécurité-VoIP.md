@@ -1,8 +1,8 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités 
-- Transferts d’appel non désirés
--
--
+- `Transferts d’appel non désirés` :
+- `Téléphone rendu inopérant` :
+- `` :
 
 ## Contre-mesures possibles
 1.
