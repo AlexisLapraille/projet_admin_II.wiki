@@ -44,7 +44,7 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 | Complexe | Peu Modulable |
 | Bonne documentation | Bonne documentation |
 | Pas de connexions simultanées | Connexions simultanées |
-| Multi-plateforme  |  |
+| Multi-plateforme  | Moins multi-plateforme |
 | Traite les contenus dynamiques | Ne traite pas les contenus dynamiques |
 # Solutions choisies + Justification
 
