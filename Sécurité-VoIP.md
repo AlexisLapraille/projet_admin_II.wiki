@@ -1,7 +1,9 @@
 # Analyse de la sécurité
 ## Risques et Vulnérabilités 
 - `Transferts d’appel non désirés` :
-- `Téléphone rendu inopérant` : Cette attaque consiste pour un hacker à initier un appel entrant vers le terminal mobile cible, et ce en utilisant un numéro SIP de 1043 caractères.
+
+- `Téléphone rendu inopérant` : Cette attaque consiste pour un hacker à initier un appel entrant vers le terminal mobile cible, et ce en utilisant un numéro SIP (Session Initiation Protocol) de 1043 caractères.
+
 - `` :
 
 ## Contre-mesures possibles
