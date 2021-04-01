@@ -5,8 +5,8 @@
 -
 
 ## Contre-mesures possibles
--
--
+1.
+2.
 
 # Sécurisation du service
 ## Contre-mesures mise en place et justifications    
