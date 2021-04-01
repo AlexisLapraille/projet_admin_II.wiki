@@ -50,4 +50,6 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 Notre groupe a décidé d'implémenter le logiciel Bind9.
 Bind9 peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 
+Il est le serveur DNS le plus utilisé de nos jours et il est totalement open-source.
+
 ## Etapes de configurations
