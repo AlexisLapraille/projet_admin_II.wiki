@@ -9,6 +9,7 @@
 - https://www.titanhq.fr/blog/owasp-risques-critiques-securite-applications/
 
 ## Réseau Interne
+- https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 - https://alternativeto.net/software/powerdns/about/
 
 ## Mail 
