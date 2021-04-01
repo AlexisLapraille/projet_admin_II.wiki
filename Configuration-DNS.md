@@ -13,3 +13,6 @@ Ne fonctionnent pas :
 
 - Fonctionnalité X : Accès refusés aux clients internes. Message de log : <..... >. Pistes suivies : <........ >
 
+
+https://www.installerunserveur.com/configuration-bind9
+https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
