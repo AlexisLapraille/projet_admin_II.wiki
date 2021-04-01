@@ -39,13 +39,13 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 
 ## Comparatif
 
-|Bind9| PowerDNS | Dnsmasq |
+|Apache| Nginx |
 |:-:|:-:|:-:|
-| Documentation complète  | Documentation légère | Documentation normale |
-| Très utilisé (70%) | Peu utilisé | Moyennement utilisé |
-| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  |  |
-| Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
-| Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
+| Documentation complète  | Documentation légère |
+| Très utilisé (70%) | Peu utilisé |
+| Toutes les fonctionnalité DNS  |
+| Serveur autoritaire |  Pas de serveur autoritaire |
+| Résolveur récursif  | Pas de résolveur récursif |
 # Solutions choisies + Justification
 
 Notre groupe a décidé d'implémenter le logiciel Bind9.
