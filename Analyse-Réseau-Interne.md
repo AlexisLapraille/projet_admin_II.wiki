@@ -60,4 +60,4 @@ Il est le serveur DNS le plus utilisé de nos jours et il est totalement open-so
 Notre groupe a décidé d'utiliser Apache car la forte présence de documentation va nous être utile. De plus, les désavantages liés à Apache ne nous limitent pas dans l'avancement de notre projet.
 # Etapes de configurations
 
-###### Les sources pour cette page.
+###### Les <a href=https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie#r%C3%A9seau-interne /a> sources pour cette page.
