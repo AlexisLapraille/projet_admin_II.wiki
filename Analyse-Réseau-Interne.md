@@ -41,11 +41,11 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 
 |Apache| Nginx |
 |:-:|:-:|
-| Documentation complète  | Documentation légère |
-| Très utilisé (70%) | Peu utilisé |
-| Toutes les fonctionnalité DNS  |
-| Serveur autoritaire |  Pas de serveur autoritaire |
-| Résolveur récursif  | Pas de résolveur récursif |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 # Solutions choisies + Justification
 
 Notre groupe a décidé d'implémenter le logiciel Bind9.
