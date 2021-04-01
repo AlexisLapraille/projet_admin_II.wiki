@@ -14,9 +14,9 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 ## Contre-mesures possibles
 1. Le SBC ou Session Border Controller, permet d’acheminer et de contrôler les communications selon des règles établies en amont. Il gère le trafic, afin qu’il ne soit jamais sur-sollicité. 
 2. Crypter les données et les voix des appels VoIP :
--- TLS (Transport Layer Security)
--- SRTP (Secure Real-Time Transport Protocol)
--- VPN (Virtual Private Network)
+- TLS (Transport Layer Security)
+- SRTP (Secure Real-Time Transport Protocol)
+- VPN (Virtual Private Network)
 
 
 ## Contre-mesures mise en place et justifications    
