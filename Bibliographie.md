@@ -25,4 +25,4 @@
 
 ## VoIP
 ### Sécurité
-https://www.magic.fr/huit-vulnerabilites-observees-dans-les-composants-voip-dandroid/
+- https://www.magic.fr/huit-vulnerabilites-observees-dans-les-composants-voip-dandroid/
