@@ -8,6 +8,9 @@
 
 ## Solutions Possibles
 
+Les logiciels possibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
+Les logiciels possibles pour le web sont : Apache et Nginx
+
 * Bind9
 > 
 * PowerDNS
