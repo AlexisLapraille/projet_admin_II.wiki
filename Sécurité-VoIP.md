@@ -3,12 +3,12 @@
 
 - `Téléphone rendu inopérant` : Cette attaque consiste pour un hacker à initier un appel entrant vers le terminal mobile cible, et ce en utilisant un numéro SIP (Session Initiation Protocol) de 1043 caractères. Un tel numéro SIP va occuper tout l’écran de la victime et celle-ci ne pourra pas prendre l’appel ou bien le refuser. Pire, si les appels sont répétés, cela peut bloquer le téléphone quelques minutes, un délai suffisamment important pour qu’un attaquant puisse en toute tranquillité corrompre un compte de messagerie par exemple.
 
-- `` : 
+- `Attaques DoS`, Déni de service : Cette attaque a pour but de surcharger le système d'appels. Les hackers mettent en place un processus automatique, qui va appeler sans cesse le système, et raccrocher. La ligne devient trop occupée pour accepter d’autres appels. 
 
 - `` :
 
 ## Contre-mesures possibles
-1.
+1. Le SBC ou Session Border Controller, permet d’acheminer et de contrôler les communications selon des règles établies en amont. Il gère le trafic, afin qu’il ne soit jamais sur-sollicité. 
 2.
 
 
