@@ -9,6 +9,8 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 
 - `Les écoutes non autorisées` : Cette attaque est basée sur le fait qu'un fraudeur va rejoindre un appel non crypté pendant sa transmission, pour pouvoir récupérer des informations. Ce type d’attaque est souvent utilisée pour le vol d’identité : sans cryptage des appels, toutes les informations sensibles sont susceptibles d’être dévoilées, notamment lors des appels du support client (noms, dates de naissance, ...).
 
+- `Les appels spams` : Ce sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
+
 - `` :
 
 ## Contre-mesures possibles
@@ -17,6 +19,8 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
     - `TLS` (Transport Layer Security), cela permet de sécuriser le trafic entrant et sortant entre les personnes appelées.
     - `SRTP` (Secure Real-Time Transport Protocol), cela permet de crypter les paquets de données transmis pendant l’appel pour que les fraudeurs ne puissent pas les décrypter.
     - `VPN` (Virtual Private Network), cela permet de fournir un tunnel sécurisé et crypté, qui permet d’envoyer et recevoir de la donnée en toute sécurité.
+3. Faire des listes de numéros autorisés ou non. 
+4. Le Test de Turing permet aussi d'identifier les appels de personnes réelles et les appels logiciels qui génèrent des spams.
 
 
 ## Contre-mesures mise en place et justifications    
