@@ -26,3 +26,4 @@
 ## VoIP
 ### Sécurité
 - https://www.magic.fr/huit-vulnerabilites-observees-dans-les-composants-voip-dandroid/
+https://aircall.io/fr/blog/voip-fr/voip-et-securite-les-5-bonnes-pratiques-a-connaitre/
