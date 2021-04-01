@@ -7,7 +7,7 @@
 * Gestion des identités des employés au niveau des services internes
 
 # Solutions Possibles
-## DNS
+## SOA et Résolveur
 Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 * `Bind9`
 > 
@@ -50,9 +50,12 @@ Les logiciels disponibles pour le web sont : Apache et Nginx
 | Plus populaire | Moins populaire |
 # Solutions choisies + Justification
 
+### SOA et Résolveur
 Notre groupe a décidé d'implémenter le logiciel Bind9.
 Bind9 peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 
 Il est le serveur DNS le plus utilisé de nos jours et il est totalement open-source. Il est reconnu comme étant un serveur stable et très populaire. De plus, il est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base.
+
+### Web
 
 # Etapes de configurations
