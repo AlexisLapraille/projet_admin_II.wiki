@@ -20,11 +20,11 @@
 ### Comparatif
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
-| documentation complète  | documentation légère | documentation normale |
-| très utilisé (70%) | peu utilisé | moyennement utilisé |
-| toutes les fonctionnalité DNS  | fonctionne sur l'environnement Unix  |  |
-| serveur autoritaire |  pas de serveur autoritaire | pas de serveur autoritaire |
-| Résolveur récursif  | pas de résolveur récursif | pas de résolveur récursif |
+| Documentation complète  | Documentation légère | Documentation normale |
+| Très utilisé (70%) | Peu utilisé | Moyennement utilisé |
+| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  |  |
+| Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
+| Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
 ## Solutions choisies + Justification
 
 ## Etapes de configurations
