@@ -22,7 +22,7 @@ Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 > DnsMasq est un petit serveur DNS (cache DNS) qui intègre un serveur DHCP. Peu gourmand en ressources et très simple à configurer, il est bien adapté à une installation sur une solution embarquée telle qu’un routeur ou point d’accès wifi.
 
 ### Web
-Les logiciels possibles pour le web sont : Apache et Nginx
+Les logiciels disponibles pour le web sont : Apache et Nginx
 
 * Bind9
 > 
