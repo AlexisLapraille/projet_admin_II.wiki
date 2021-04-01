@@ -6,7 +6,11 @@
 * Mettre en place un contrôle de trafic web généré par les employés
 * Gestion des identités des employés au niveau des services internes
 ## Solutions Possibles
-* BIND9
+* Bind9
+> 
+* PowerDNS
+> 
+* Dnsmasq
 > 
 ### Comparatif
 |Bind9| PowerDNS | Dnsmasq |
