@@ -8,7 +8,7 @@
 
 ## Solutions Possibles
 ### DNS
-Les logiciels possibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
+Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 * Bind9
 > 
 * PowerDNS
