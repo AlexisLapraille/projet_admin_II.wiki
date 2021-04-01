@@ -11,7 +11,9 @@
 ## Réseau Interne
 - https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 - https://alternativeto.net/software/powerdns/about/
-https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
+- https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
+
+- https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/#:~:text=Les%20serveurs%20Web%20open%20source,traitement%20bas%C3%A9%20sur%20les%20%C3%A9v%C3%A8nements.
 
 ## Mail 
 
