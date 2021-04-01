@@ -15,6 +15,8 @@
 
 - https://kinsta.com/fr/base-de-connaissances/qu-est-ce-qu-apache/
 - https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/#:~:text=Les%20serveurs%20Web%20open%20source,traitement%20bas%C3%A9%20sur%20les%20%C3%A9v%C3%A8nements.
+- https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
+- https://www.lemagit.fr/definition/Load-balancer-repartition-de-charge#:~:text=La%20r%C3%A9partition%20de%20charge%2C%20ou,et%20la%20capacit%C3%A9%20du%20r%C3%A9seau.
 
 ## Mail 
 
