@@ -26,5 +26,5 @@
 | Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
 | Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
 ## Solutions choisies + Justification
-
+BIND peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 ## Etapes de configurations
