@@ -7,7 +7,7 @@
 * Gestion des identités des employés au niveau des services internes
 ## Solutions Possibles
 * Bind9
-> 
+> BIND peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, ...
 * PowerDNS
 > PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés Unix. PowerDNS propose un grand nombre de backends différents allant des fichiers de zone de style BIND simples aux bases de données relationnelles et aux algorithmes d'équilibrage de charge / de basculement. Un récurseur DNS est également inclus en tant que programme distinct.
 
