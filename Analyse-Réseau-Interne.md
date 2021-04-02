@@ -25,11 +25,11 @@ Les logiciels disponibles pour le DNS sont : Bind9, PowerDNS, DnsMasq
 
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
-| Documentation complète  | Documentation légère | Documentation normale |
-| Très utilisé (70%) | Peu utilisé | Moyennement utilisé |
+| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale |
+| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé |
 | Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / |
-| Serveur autoritaire |  Pas de serveur autoritaire | Pas de serveur autoritaire |
-| Résolveur récursif  | Pas de résolveur récursif | Pas de résolveur récursif |
+| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire |
+| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif |
 ## Web
 Les logiciels disponibles pour le web sont : Apache et Nginx
 
