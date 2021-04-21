@@ -10,6 +10,8 @@
 
 ## WEB
 
+* `sudo systemctl start apache2`
+* `sudo service apache2 start`
 
 # Maintenance
 
@@ -34,5 +36,4 @@ config :
 
 log : 
 * /var/log/apache
-* /var/log/mysql
 * /var/log/php
