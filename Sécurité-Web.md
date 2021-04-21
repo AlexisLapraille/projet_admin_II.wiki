@@ -28,6 +28,8 @@
 
 ### Sécuriser les dossiers du site web
 
+### Sécuriser l'accès à la base de données
+
 
 ## Configuration des contre-mesures mises en places
 à venir
