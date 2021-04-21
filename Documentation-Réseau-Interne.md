@@ -1,13 +1,15 @@
-# Organisation des configurations
+# Organisation des configurations de démarrage des service
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant).
+## Resolveur
 
-Ils ont organisés de la manière suivante :
+* named -c/etc/bind/named.conf -g
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ...
-- ...
+## SOA
+
+* named -g
+
+## WEB
+
 
 # Maintenance
 
