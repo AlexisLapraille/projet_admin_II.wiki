@@ -24,13 +24,13 @@ source : https://fr.wikipedia.org/wiki/Dnsmasq#:~:text=Dnsmasq%20est%20un%20serv
 source : https://fr.wikipedia.org/wiki/PowerDNS
 ## Comparatif (non finalisé)
 
-|Bind9| Dnsmasq | PowerDNS |
+|Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
-| documentation complète  | documentation normal | documentation legère |
-| très utilisé (70%) | moyennement utilisé | peu utilisé |
-| toutes les fonctionnalité DNS  |   | fonctionne sur l'environnement Unix |
-| serveur autoritaire |  pas de serveur autoritaire | pas de serveur autoritaire |
-| Résolveur récursif  | pas de résolveur récursif | pas de résolveur récursif |
+| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale |
+| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé |
+| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / |
+| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire |
+| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif |
 ## Choix, descriptif précis et justification de la solution
 Notre groupe a décidé d'implémenter le logiciel BIND9. <br></br>
 BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé et est totalement open source. Possédant une grande stabilité, une gestion des adresses IPv6. Une large communauté et d'une documentation complète et efficace. De plus, il est très sécurisé (pq) 
