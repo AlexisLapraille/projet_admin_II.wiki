@@ -11,7 +11,7 @@
 ## WEB
 
 * `sudo systemctl start apache2`
-* `sudo service apache2 start`
+* `sudo service apache2 start` (ancienne version)
 
 # Organisation des configurations pour arrêter les services
 
@@ -25,8 +25,8 @@
 
 ## WEB
 
-* `sudo systemctl start apache2`
-* `sudo service apache2 start`
+* `sudo systemctl stop httpd`
+* `sudo service httpd stop` (ancien version)
 # Maintenance
 
 
