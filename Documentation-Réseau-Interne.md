@@ -17,11 +17,13 @@
 
 ## Resolveur
 
-* `named -c/etc/bind/named.conf -g`
+* `ps -a `
+* `kill id`
 
 ## SOA
 
-* `named -g`
+* `ps -a `
+* `kill id`
 
 ## WEB
 
