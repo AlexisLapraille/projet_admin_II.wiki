@@ -1,4 +1,4 @@
-# Organisation des configurations de démarrage des service
+# Organisation des configurations de démarrage des services
 
 ## Resolveur
 
@@ -13,6 +13,20 @@
 * `sudo systemctl start apache2`
 * `sudo service apache2 start`
 
+# Organisation des configurations pour arrêter les services
+
+## Resolveur
+
+* `named -c/etc/bind/named.conf -g`
+
+## SOA
+
+* `named -g`
+
+## WEB
+
+* `sudo systemctl start apache2`
+* `sudo service apache2 start`
 # Maintenance
 
 
