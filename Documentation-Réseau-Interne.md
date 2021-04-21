@@ -2,11 +2,11 @@
 
 ## Resolveur
 
-* named -c/etc/bind/named.conf -g
+* `named -c/etc/bind/named.conf -g`
 
 ## SOA
 
-* named -g
+* `named -g`
 
 ## WEB
 
