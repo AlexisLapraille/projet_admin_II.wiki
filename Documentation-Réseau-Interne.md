@@ -17,7 +17,20 @@ Ils ont organisés de la manière suivante :
 ## Procédures et collecte d'information
 
 En cas de dysfonctionnement :
+
+commande : 
 * vérifier la connexion entre deux entités à l'aide de la commande : `ping`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
 * vérifier si les ports sont bien ouvert : `nmap`
-*
+
+config : 
+* vérifier les config du résolveur : 
+- `named-checkconf /etc/bind/named.conf`
+* vérifier les config du SOA : 
+- `named-checkconf /etc/bind/named.conf`
+- `named-checkconf /etc/bind/master/site
+
+log : 
+* /var/log/apache
+* /var/log/mysql
+* /var/log/php
