@@ -32,7 +32,7 @@ config :
 - `named-checkconf /etc/bind/named.conf`
 * vérifier les config du SOA : 
 - `named-checkconf /etc/bind/named.conf`
-- `named-checkconf /etc/bind/master/site
+- `named-checkconf /etc/bind/master/site`
 
 log : 
 * /var/log/apache
