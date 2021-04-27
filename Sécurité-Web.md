@@ -31,10 +31,15 @@ L'utilisation de l'HTTPS va donc être indispensable. Il va falloir générer et
 
 ### 2. Interdire l'accès aux non-humains
 
+L'accès au site par des entités non humaines sera interdit pour bloquer les attaques possibles. Il sera effectuer par le fichier de configuration de bind. Il renverra le code erreur au client (ici non humain).
+
 ### 3. Sécuriser les dossiers du site web
+
+Les dossiers web seront accessibles seulement aux utilisateurs concernés. Cela renforcera la sécurité des configurations du serveur web.
 
 ### 4. Sécuriser l'accès à la base de données
 
+Pour éviter des injections SQL, les accès à la base de données se fera par des paramètres. Cela se fera avec la fonction `bind_params`. Cette fonction permet de rajouter des paramètres à des scripts SQL. Ce qui rend l'injection SQL plus compliquée.
 
 ## Configuration des contre-mesures mises en places
 ### 1. 
