@@ -20,22 +20,21 @@ Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pou
 > Le but est de surcharger la cible et de ralentir ou de l’écraser. Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime.
 
 # Sécurisation du service
-## comment contrer ces attaques sur le web
-* l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS
-* l'utilisation de plusieurs serveur hébergeur (possible) pour contrer les attaques de DDOS
-* restreindre l'accès au serveur DNS
-* configurer plusieurs serveur DNS 
-* l'utilisation du protocole DNSSEC
-1. Mettre en place un échange crypté entre client et web service (HTTPS).
-1. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
-1. Mécanisme de contrôle d'accès fiable.
-1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
 
 ## comment contrer les attaques sur le DNS
+1. l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS* l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS
 1. Mettre à jour les serveurs DNS
 1. Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
 1. Limiter le cache
 1. Vérifier que le cache ne garde pas les enregistrements additionnels.
+1. l'utilisation du protocole DNSSEC
+1. restreindre l'accès au serveur DNS
+
+## comment contrer ces attaques sur le web
 
 
+1. Mettre en place un échange crypté entre client et web service (HTTPS).
+1. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
+1. Mécanisme de contrôle d'accès fiable.
+1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
 source : https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
