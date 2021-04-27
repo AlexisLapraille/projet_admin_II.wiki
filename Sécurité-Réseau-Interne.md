@@ -7,9 +7,10 @@
 > Une attaque DDoS réussie contre un serveur DNS peut provoquer une panne, ce qui rend les utilisateurs incapables de naviguer sur le Web
 * Les attaques DNS Cache Poisoning and Spoofing : L’empoisonnement DNS survient lorsque l’un de ces caches est compromis.<br></br>
 
-+ Spoofing : L'objectif de cette attaque est de rediriger, à leur insu, des Internautes vers des sites pirates. Pour la mener à bien, le pirate utilise des faiblesses du protocole DNS (Domain Name System) et/ou de son implémentation au travers des serveurs de nom de domaine
+ 
+Spoofing : L'objectif de cette attaque est de rediriger, à leur insu, des Internautes vers des sites pirates. Pour la mener à bien, le pirate utilise des faiblesses du protocole DNS (Domain Name System) et/ou de son implémentation au travers des serveurs de nom de domaine
 
-+ Poisoning : L'objectif est de corrompre le cache DNS avec de fausses informations pour, à nouveau rediriger l'utilisateur sur, par exemple, des sites frauduleux.
+Poisoning : L'objectif est de corrompre le cache DNS avec de fausses informations pour, à nouveau rediriger l'utilisateur sur, par exemple, des sites frauduleux.
 
 Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pour objectif d’aller consulter sa boîte email. Le DNS ayant été empoisonné, ce n’est pas la page gmail.com qui s’affiche mais une page frauduleuse choisie par l’attaquant, dans le but par exemple de récupérer les accès aux boîtes emails
 - En exploitant le système de mise en cache DNS.<br></br>
