@@ -30,8 +30,7 @@ Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pou
 1. l'utilisation du protocole DNSSEC
 1. restreindre l'accès au serveur DNS
 
-## comment contrer ces attaques sur le web
-
+## comment contrer les attaques sur le web
 
 1. Mettre en place un échange crypté entre client et web service (HTTPS).
 1. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
