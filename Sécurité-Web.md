@@ -22,13 +22,13 @@
 
 
 ## Contre-mesures mise en place et justifications    
-### HTTPS
+### 1. HTTPS
 
-### Interdire l'accès aux non-humains
+### 2. Interdire l'accès aux non-humains
 
-### Sécuriser les dossiers du site web
+### 3. Sécuriser les dossiers du site web
 
-### Sécuriser l'accès à la base de données
+### 4. Sécuriser l'accès à la base de données
 
 
 ## Configuration des contre-mesures mises en places
