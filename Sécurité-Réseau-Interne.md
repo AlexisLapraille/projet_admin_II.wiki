@@ -15,13 +15,13 @@
 > Le but est de surcharger la cible et de ralentir ou de l’écraser. Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime.
 
 # Sécurisation du service
-## comment contrer ces attaques 
+## comment contrer ces attaques sur le web
 * l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS
 * l'utilisation de plusieurs serveur hébergeur (possible) pour contrer les attaques de DDOS
 * restreindre l'accès au serveur DNS
 * configurer plusieurs serveur DNS 
 * l'utilisation du protocole DNSSEC
-
+## comment contrer les attaques sur le DNS
 1. Mettre à jour les serveurs DNS
 1. Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
 1. Limiter le cache
