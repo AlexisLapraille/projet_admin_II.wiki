@@ -9,6 +9,7 @@
 - https://caseo.ch/blog/importance
 - https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
 - https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/
+- https://geekflare.com/sql-injection-prevention-php/
 
 ## Réseau Interne
 ### Analyse
