@@ -8,10 +8,10 @@ Toutes les fonctionnalités ont été configurées (cfr [Etapes de configuration
 #### 1. Installer Bind9
 
 Installation se fait à l'aide de la commande "apt-get" et de l'écriture des des fichiers de configuration de base.
-- named.conf : C'est le fichier principal contenant tous les fichiers de configuration secondaire.
-- named.conf.default-zones : Fichier contenant la configuration des zones par défaut.
-- named.conf.options : Fichier contenant les options de Bind.
-- named.conf.log : Fichier contenant les paramètres des logs. Tous les fichiers se trouvent dans le "/etc/bind/"
+- `named.conf` : C'est le fichier principal contenant tous les fichiers de configuration secondaire.
+- `named.conf.default-zones` : Fichier contenant la configuration des zones par défaut.
+- `named.conf.options` : Fichier contenant les options de Bind.
+- `named.conf.log` : Fichier contenant les paramètres des logs. Tous les fichiers se trouvent dans le "/etc/bind/"
 
 Implémenter Bind9
  
