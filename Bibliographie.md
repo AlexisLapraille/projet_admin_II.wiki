@@ -1,4 +1,7 @@
 ## DNS Public
+### Configuration
+- https://www.installerunserveur.com/configuration-bind9
+- https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
 - https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
 ## Web Public
