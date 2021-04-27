@@ -16,6 +16,11 @@ Installation se fait à l'aide de la commande "apt-get" et de l'écriture des de
 #### 2.Implémenter Bind9
 - Implémenter Bind9 avec les différents fichiers de configuration et de zone
  
+# Fichiers de configuration
+### Organisation des fichiers
+Pour ce service les fichiers de configurations se trouvent dans le SOA INTERNE et le RESOLVER.
+- Le fichier named.conf.options contient la configuration du SOA INTERNE.
+- Le fichier named.conf qui contient la configuration du RESOLVER.
 
 https://www.installerunserveur.com/configuration-bind9
 
