@@ -7,6 +7,7 @@
 - https://geekflare.com/fr/web-backend-security-risk/
 - https://www.bart-konieczny.com/fr/blog/securite-des-applications-web/securie-des-web-services-les-attaques#:~:text=Le%20premier%20danger%20commun%20entre,lieu%20d'un%20integer).&text=L'un%20des%20moyens%20de,leur%20soumission%20dans%20l'application.
 - https://www.titanhq.fr/blog/owasp-risques-critiques-securite-applications/
+- https://caseo.ch/blog/importance-https#:~:text=Le%20HTTPS%20a%20pour%20but,les%20donn%C3%A9es%20%C3%A9chang%C3%A9es%20sont%20crypt%C3%A9es.
 
 ## Réseau Interne
 ### Analyse
