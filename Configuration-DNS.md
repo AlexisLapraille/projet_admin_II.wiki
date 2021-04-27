@@ -25,7 +25,3 @@ Pour ce service les fichiers de configurations se trouvent dans le SOA INTERNE e
 #### Fichiers de zones
 Le fichier de zone se trouve dans le répertoire "/etc/bind/zones/" pour rassembler tous les fichiers de zones dans un seul et même répertoire.
 Ce fichier permettra au serveur DNS de traduire un nom d'hôte qui se trouve dans sa zone en adresse IP.
-
-https://www.installerunserveur.com/configuration-bind9
-
-https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
