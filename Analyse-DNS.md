@@ -40,6 +40,8 @@ BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé
 
 ## Eléments de configuration
 1. Création d'un conteneur Docker
-2. Configuration de BIND9
+1. Configuration de BIND9
+1. Création et configuration des fichier interne
+1. Création de zone pour le domaine
 3. configuration resource record
 
