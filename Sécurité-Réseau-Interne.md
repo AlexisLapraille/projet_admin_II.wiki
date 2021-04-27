@@ -22,18 +22,18 @@ Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pou
 # Sécurisation du service
 
 ## comment contrer les attaques sur le DNS
-1. l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS* l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS
-1. Mettre à jour les serveurs DNS
-1. Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
-1. Limiter le cache
+1. l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS* l'utilisation de de pare-feu vont être implémenté pour contrer les attaques de DDOS (réalisé)
+1. Mettre à jour les serveurs DNS (réalisé)
+1. Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité (réalisé)
+1. Limiter le cache (réalisé)
 1. Vérifier que le cache ne garde pas les enregistrements additionnels.
 1. l'utilisation du protocole DNSSEC
-1. restreindre l'accès au serveur DNS
+1. restreindre l'accès au serveur DNS (réalisé)
 
 ## comment contrer les attaques sur le web
 
 1. Mettre en place un échange crypté entre client et web service (HTTPS).
 1. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
-1. Mécanisme de contrôle d'accès fiable.
-1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
+1. Mécanisme de contrôle d'accès fiable. (réalisé)
+1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité. (réalisé)
 source : https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
