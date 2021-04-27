@@ -24,6 +24,10 @@
 ## Contre-mesures mise en place et justifications    
 ### 1. HTTPS
 
+Le HTTPS a pour but d’empêcher l’interception de communications entre votre site et vos utilisateurs. Sans lui l’écoute de ces échanges est possible et, plus grave, les données interceptées peuvent être utilisées par des tiers à des fins non consenties. 
+
+L'utilisation de l'HTTPS va donc être indispensable.
+
 ### 2. Interdire l'accès aux non-humains
 
 ### 3. Sécuriser les dossiers du site web
