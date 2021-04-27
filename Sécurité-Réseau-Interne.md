@@ -11,6 +11,8 @@
 > La finalité de l’empoisonnement DNS est d’acheminer les utilisateurs vers un site Web frauduleux. Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pour objectif d’aller consulter sa boîte email. Le DNS ayant été empoisonné, ce n’est pas la page gmail.com qui s’affiche mais une page frauduleuse choisie par l’attaquant, dans le but par exemple de récupérer les accès aux boîtes emails
 - En exploitant le système de mise en cache DNS.<br></br>
 
+### Les attaques Web:
+
 
 # Sécurisation du service
 ## comment contrer ces attaques 
