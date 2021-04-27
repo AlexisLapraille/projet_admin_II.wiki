@@ -2,8 +2,7 @@
 
 ## les différentes attaques possible 
 ### Les attaques DNS:
-* Les attaques par amplifications DNS (DDOS mais ne touche pas le système du DNS):
-> Le but est de surcharger la cible et de ralentir ou de l’écraser. Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime.
+
 * Les attaques DNS (DDOS vise le système du DNS):
 > Une attaque DDoS réussie contre un serveur DNS peut provoquer une panne, ce qui rend les utilisateurs incapables de naviguer sur le Web
 * Les attaques DNS Cache Poisoning and Spoofing :
@@ -12,7 +11,8 @@
 - En exploitant le système de mise en cache DNS.<br></br>
 
 ### Les attaques Web:
-
+* Les attaques par amplifications DNS (DDOS mais ne touche pas le système du DNS):
+> Le but est de surcharger la cible et de ralentir ou de l’écraser. Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime.
 
 # Sécurisation du service
 ## comment contrer ces attaques 
