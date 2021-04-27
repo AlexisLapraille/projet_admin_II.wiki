@@ -12,21 +12,22 @@
 
 
 ## Contre-mesures possibles
-1. Mettre en place un échange crypté entre client et web service (HTTPS).
+- Mettre en place un échange crypté entre client et web service (HTTPS).
 
-2. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
+- Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
 
-3. Mécanisme de contrôle d'accès fiable.
+- Mécanisme de contrôle d'accès fiable.
 
-4. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
+- Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
 
+- Mettre à jour régulièrement le logiciel
 
 ## Contre-mesures mise en place et justifications    
 ### 1. HTTPS
 
 Le HTTPS a pour but d’empêcher l’interception de communications entre votre site et vos utilisateurs. Sans lui l’écoute de ces échanges est possible et, plus grave, les données interceptées peuvent être utilisées par des tiers à des fins non consenties. 
 
-L'utilisation de l'HTTPS va donc être indispensable.
+L'utilisation de l'HTTPS va donc être indispensable. Il va 
 
 ### 2. Interdire l'accès aux non-humains
 
