@@ -22,5 +22,10 @@
 * configurer plusieurs serveur DNS 
 * l'utilisation du protocole DNSSEC
 
+1. Mettre à jour les serveurs DNS
+1. Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
+1. Limiter le cache
+1. Vérifier que le cache ne garde pas les enregistrements additionnels.
+
 
 source : https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
