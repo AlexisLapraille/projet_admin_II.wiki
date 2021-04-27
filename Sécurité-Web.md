@@ -32,7 +32,14 @@
 
 
 ## Configuration des contre-mesures mises en places
-à venir
+### 1. 
+
+### 2. 
+
+### 3. 
+
+### 4. 
+
 
 
 
