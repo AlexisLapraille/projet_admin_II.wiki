@@ -13,7 +13,7 @@ Installation se fait à l'aide de la commande "apt-get" et de l'écriture des de
 - `named.conf.options` : Fichier contenant les options de Bind.
 - `named.conf.log` : Fichier contenant les paramètres des logs. Tous les fichiers se trouvent dans le "/etc/bind/"
 
-#### 2.Implémenter Bind9
+#### 2. Implémenter Bind9
 - Implémenter Bind9 avec les différents fichiers de configuration et de zone
  
 # Fichiers de configuration
