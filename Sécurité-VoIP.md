@@ -27,28 +27,11 @@ Beaucoup des risques et des vulnérabilités liés au VoIP sont des attaques sou
 
 
 ## Contre-mesures mise en place et justifications    
-à venir
+
 
 
 ## Configuration des contre-mesures mises en places
-à venir
 
 
-# Sécurisation du service
-
-## Protection des fichiers des sites web
-à venir
-
-
-## Accessibilité base de données
-à venir
-
-
-## Permission d'accès du serveur web à la base de données
-à venir
-
-
-## Sécurisation des formulaires du site
-à venir
 
 ###### Les [sources](https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie#s%C3%A9curit%C3%A9-1) pour cette page.
