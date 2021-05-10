@@ -12,7 +12,7 @@
 
 # Organisation des fichiers
 
-![](projet_admin_II/images/web_arboresence.PNG)
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/organisationBind.PNG)
 
 
 
