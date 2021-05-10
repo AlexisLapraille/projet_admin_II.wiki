@@ -3,7 +3,7 @@ L'entreprise WoodyToys voudrait avoir accès à une adresse mail pour chacun de 
 Il faut donc :
 
 * un server SMTP
-* du POP ou du IMAP
+* POP/IMAP
 * configurer le SOA externe pour l'envoi de mail
 # Identification et comparaison des solutions possibles
 # Choix, descriptif précis et justification de la solution
