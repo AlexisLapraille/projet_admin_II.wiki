@@ -12,11 +12,12 @@ Il faut donc :
 * OpenSMTPD
 * Qmail
 * Sendmail
-src = https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique
+
 ## Possibilité pour le POP/IMAP
 * Courier Mail Server
 * Cyrus
 * Dovecot
+
 ## Comparatif pour le serveur SMTP
 ## Comparatif pour le POP/IMAP
 # Choix, descriptif précis et justification de la solution
