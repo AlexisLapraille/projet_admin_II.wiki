@@ -12,11 +12,7 @@
 
 # Organisation des fichiers
 
-WEB --- Config --- httpd.conf
-    |
-    --- site   --- b2b --- index.php
-               |
-               --- www --- index.html
+
 
 
 
