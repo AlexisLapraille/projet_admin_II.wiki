@@ -19,9 +19,9 @@
 ### Les fichier se retrouvent tous dans un fichier commun `web`, qui possède 2 directory : site et config et un Dockerfile (création de l'image apache).
 * site possèdent 2 directory : 
 1. b2b (site dynamique) avec un fichier index.php 
-1. www (site statique) avec un fichier index.html
+2. www (site statique) avec un fichier index.html
 * config qui possède un file :
-2. httpd.conf ... 
+1. httpd.conf ... 
 
 # Troubleshooting
 
