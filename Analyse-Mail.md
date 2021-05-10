@@ -6,6 +6,9 @@ Il faut donc :
 * POP/IMAP
 * configurer le SOA externe pour l'envoi de mail
 # Identification et comparaison des solutions possibles
+## Possibilité pour le serveur SMTP
+## Possibilité pour le POP/IMAP
+
 # Choix, descriptif précis et justification de la solution
 
 # Éléments de configuration
