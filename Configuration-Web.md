@@ -14,7 +14,6 @@
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/web_arboresence.PNG)
 
-
 ## Justification 
 ### Les fichier se retrouvent tous dans un fichier commun `web`, qui possède 2 directory : site et config et un Dockerfile (création de l'image apache).
 * site possèdent 2 directory : 
@@ -22,6 +21,8 @@
 2. www (site statique) avec un fichier index.html
 * config qui possède un file :
 1. httpd.conf (le fichier de configuration apache) 
+
+Rem : un dossier db à été creer pour contenir le dockerfile pour créer un base de donnée mysql 
 
 # Troubleshooting
 
