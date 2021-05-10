@@ -9,7 +9,7 @@
 * Executer des commande dans un container : `docker exec -it [container-name] bash`
 * Chercher une image sur dockerhub : `docker pull AlexisLapraille/projet-admin-2:[tag-name]`
 
-## Organisation des files : 
+# Organisation des files : 
 ## DNS
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/dns_arborescences.PNG)
 ## Web
