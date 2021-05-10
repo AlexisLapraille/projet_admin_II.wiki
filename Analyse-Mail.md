@@ -8,8 +8,10 @@ Il faut donc :
 # Identification et comparaison des solutions possibles
 ## Possibilité pour le serveur SMTP
 ## Possibilité pour le POP/IMAP
+## Comparatif pour le serveur SMTP
+## Comparatif pour le POP/IMAP
 # Choix, descriptif précis et justification de la solution
 ## Choix pour le SMTP
 ## Choix pour le POP/IMAP 
-
+Postfix
 # Éléments de configuration
