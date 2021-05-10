@@ -33,8 +33,7 @@ source : https://fr.wikipedia.org/wiki/PowerDNS
 | Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif |
 ## Choix, descriptif précis et justification de la solution
 Notre groupe a décidé d'implémenter le logiciel BIND9. <br></br>
-BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé et est totalement open source. Possédant une grande stabilité, une gestion des adresses IPv6. Une large communauté et d'une documentation complète et efficace. De plus, il est très sécurisé (pq) 
-***
+BIND9 (Berkeley Internet Name Daemon) est le serveur le plus couramment utilisé et est totalement open source. Possédant une grande stabilité, une gestion des adresses IPv6. Une large communauté et d'une documentation complète et efficace. De plus, il existe un grand nombre de recueille de vulnérabilité actuelle de bind9 et par conséquent, une possibilité d'adaptation par rapport à ces vulnérabilités.
 
 
 
