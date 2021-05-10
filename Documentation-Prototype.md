@@ -10,16 +10,10 @@
 * Chercher une image sur dockerhub : `docker pull AlexisLapraille/projet-admin-2:[tag-name]`
 
 ## Organisation des files : 
-### DNS
-
-**
-
+## DNS
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/dns_arborescences.PNG)
-### Web
-
-**
-
+## Web
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/web_arboresence.PNG)
-### Db
+## Db
 
 # Déploiement du prototype
