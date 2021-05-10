@@ -1,8 +1,6 @@
-# Analyse
-## Besoins techniques
+# Besoins techniques
 
-## Identification et comparaison des solutions possibles
+# Identification et comparaison des solutions possibles
+# Choix, descriptif précis et justification de la solution
 
-## Choix, descriptif précis et justification de la solution
-
-## Éléments de configuration
+# Éléments de configuration
