@@ -9,4 +9,9 @@
 * Executer des commande dans un container : `docker exec -it [container-name] bash`
 * Chercher une image sur dockerhub : `docker pull AlexisLapraille/projet-admin-2:[tag-name]`
 
+## Organisation des files : 
+### DNS
+### Web
+### Db
+
 # Déploiement du prototype
