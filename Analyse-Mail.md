@@ -22,6 +22,11 @@ Il faut donc :
 ## Comparatif pour le POP/IMAP
 # Choix, descriptif précis et justification de la solution
 ## Choix pour le SMTP
-## Choix pour le POP/IMAP 
 Postfix
+## Choix pour le POP/IMAP 
+Cyrus
+
 # Éléments de configuration
+
+
+src = https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique
