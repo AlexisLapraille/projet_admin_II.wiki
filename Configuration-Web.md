@@ -21,7 +21,7 @@
 1. b2b (site dynamique) avec un fichier index.php 
 2. www (site statique) avec un fichier index.html
 * config qui possède un file :
-1. httpd.conf ... 
+1. httpd.conf (le fichier de configuration apache) 
 
 # Troubleshooting
 
