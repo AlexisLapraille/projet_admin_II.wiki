@@ -11,7 +11,9 @@
 
 ## Organisation des files : 
 ### DNS
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/dns_arborescences.PNG)
 ### Web
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/web_arboresence.PNG)
 ### Db
 
 # Déploiement du prototype
