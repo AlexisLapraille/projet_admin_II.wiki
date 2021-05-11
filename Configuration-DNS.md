@@ -1,7 +1,7 @@
 
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [Etapes de configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS#el%C3%A9ments-de-configuration)).
+Toutes les fonctionnalités ont été configurées (cfr [Elements de configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS#el%C3%A9ments-de-configuration)).
 
 ### Voici les fonctionnalités qui fonctionnent :
 
