@@ -18,8 +18,10 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 - `RUN apt-get install -y bind9-doc`
 
 
-#### 3. Implémenter Bind9
-- Implémenter Bind9 avec les différents fichiers de configuration et de zone
+#### 3. Création du fichier db.m1-4.ephec-ti.be
+- Ajout du NS -->
+- Ajout du serveur web
+- Ajout du serveur mail
  
 # Fichiers de configuration
 ### Organisation des fichiers
