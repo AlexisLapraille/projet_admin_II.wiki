@@ -36,9 +36,9 @@ besoin :
 | sécurisé  | mauvaise sécurité | mauvaise sécurité | sécurisé |
 | TOP 4 use  | Top 4 use | Top 4 use | Top 4 use |
 ## Comparatif pour le POP/IMAP
-|Bind9| PowerDNS | Dnsmasq |
+| Cyrus | Courier Mail Server | Dovecot |
 |:-:|:-:|:-:|
-| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale |
+| Documentation complète  | Documentation normal | Documentation normale |
 | Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé |
 | Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / |
 | Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire |
@@ -48,6 +48,13 @@ besoin :
 Pour ce qui concerne le serveur SMTP nous utilisé Postfix car ce service est le plus répandu. De plus, la documentation en français nous sera d'une grande utilité surtout qu'il est connu pour être admin friendly. Le fait que le service soit géré par Google nous montre également un certains sérieux dans ce service et il nous assure une certaine qualité. Il est plus lourd que ses concurrents mais la différence n'est pas suffisament grande pour être un réel obstacle. De plus, PostFix est compatible avec le MDA choisi ci dessous.
 ## Choix pour le POP/IMAP 
 Cyrus
+Pour passer à l'étape supérieure, celle qui consiste à pouvoir « facilement » gérer :
+
+plusieurs domaines de messagerie sur la même structure ;
+plusieurs centaines de comptes de messagerie ;
+les alias ;
+les redirections ;
+d'autres choses encore…
 
 # Éléments de configuration
 
@@ -61,3 +68,4 @@ https://fr.wikipedia.org/wiki/Sendmail#:~:text=Sendmail%20est%20un%20serveur%20d
 https://en.wikipedia.org/wiki/Courier_Mail_Server
 https://www.cyrusimap.org/
 https://fr.wikipedia.org/wiki/Dovecot
+http://irp.nain-t.net/doku.php/200messagerie:030postfix3:start
