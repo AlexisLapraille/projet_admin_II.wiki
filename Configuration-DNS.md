@@ -11,6 +11,8 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 - Ouvrir le port 53 en UDP/TCP
 - Lancer le service
 
+![image](https://user-images.githubusercontent.com/64017390/117952397-6d0a2a80-b315-11eb-9c04-f09765581d2d.png)
+
 #### 2. Installer Bind9
 - `RUN apt-get install -y bind9`
 - `RUN apt-get install -y dnsutils`
