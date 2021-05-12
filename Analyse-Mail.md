@@ -32,7 +32,7 @@ besoin :
 ## Comparatif pour le POP/IMAP
 # Choix, descriptif précis et justification de la solution
 ## Choix pour le SMTP
-Postfix
+En ce qui concerne le MTA nous allons partir sur Postfix car ce service est le plus répandu. De plus, la documentation en français nous sera d'une grande utilité surtout qu'il est connu pour être admin friendly. Le fait que le service soit géré par Google nous montre également un certains sérieux dans ce service et il nous assure une certaine qualité. Il est plus lourd que ses concurrents mais la différence n'est pas suffisament grande pour être un réel obstacle. De plus, PostFix est compatible avec le MDA choisi ci dessous.
 ## Choix pour le POP/IMAP 
 Cyrus
 
