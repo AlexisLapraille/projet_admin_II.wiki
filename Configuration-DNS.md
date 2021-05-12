@@ -25,6 +25,8 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 
 #### 4. Modification du fichier named.conf.local
 - Ajout de la zone "m1-4.ephec-ti.be"
+![image](https://user-images.githubusercontent.com/64017390/117950372-67134a00-b313-11eb-829f-eb3d411b04f5.png)
+
  
 # Fichiers de configuration
 ### Organisation des fichiers
