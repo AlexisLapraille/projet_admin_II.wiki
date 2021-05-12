@@ -4,12 +4,14 @@
 Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS#el%C3%A9ments-de-configuration)).
 
 ### Voici les fonctionnalités qui fonctionnent :
-
-#### 1. Installer Bind9
-
+#### 1. Création d'un DockerFile
 
 
-#### 2. Implémenter Bind9
+#### 2. Installer Bind9
+
+
+
+#### 3. Implémenter Bind9
 - Implémenter Bind9 avec les différents fichiers de configuration et de zone
  
 # Fichiers de configuration
