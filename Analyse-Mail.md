@@ -1,20 +1,25 @@
 # Besoins techniques
-L'entreprise WoodyToys voudrait avoir accès à une adresse mail pour chacun de ses employés(nom.prenom@woodytoys.be), une pour la secrétaire(contact@woodytoys.be) et une redirigée vers les commerciaux(b2b@woodytoys.be). Cette adresse mail sera accessible à l'intérieur comme à l'extérieur du réseau de l'entreprise.
-Il faut donc :
+Notre client WoodyToys voudrait avoir accès à une adresse mail pour chacun de ses employés(nom.prenom@woodytoys.be), ainsi qu'un accès pour la secrétaire(contact@woodytoys.be) et d'un autre accès vers les commerciaux(b2b@woodytoys.be) (accessible de puis l'intérieur et l'extérieur du réseau).
 
-a faire
+Les employés de WoodyToys doivent pouvoir accéder à leur mail et envoyer des mail depuis leur mail application. Ils doivent aussi pouvoir joindre le serveur DNS de l'entreprise en externe quand ils sont hors réseau.
 
+besoin :
 * un server SMTP
 * POP/IMAP
 * configurer le SOA externe pour l'envoi de mail
+
 # Identification et comparaison des solutions possibles
 ## Possibilité pour le serveur SMTP
 * Postfix
+> est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques (courriels) et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
 * Exim
+> est un serveur de messagerie électronique (ou Mail Transfer Agent en anglais) utilisé sur de nombreux systèmes de type UNIX.
 * OpenSMTPD
+> OpenSMTPD (OpenBSD Simple Mail Transfer Protocol Daemon) est un serveur de messagerie électronique et un logiciel libre publié sous licence ISC.
 * Qmail
+> qmail est un serveur de messagerie électronique (Mail Transport Agent) pour Linux et autres dérivés d'Unix, créé par le cryptologue Daniel J. Bernstein. Il permet de mettre en place un service SMTP (Simple Mail Transfert Protocol) permettant l'envoi de courriels.
 * Sendmail
-
+> Sendmail est un serveur de messagerie électronique dont le code source est ouvert. Il se charge de la livraison et de l'envoi de courriers électroniques (courriels).
 ## Possibilité pour le POP/IMAP
 * Courier Mail Server
 * Cyrus
@@ -32,3 +37,8 @@ Cyrus
 
 
 src = https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique
+src = https://fr.wikipedia.org/wiki/Postfix
+https://fr.wikipedia.org/wiki/Exim
+https://fr.wikipedia.org/wiki/OpenSMTPD
+https://fr.wikipedia.org/wiki/Qmail#:~:text=qmail%20est%20un%20serveur%20de,permettant%20l'envoi%20de%20courriels.
+https://fr.wikipedia.org/wiki/Sendmail#:~:text=Sendmail%20est%20un%20serveur%20de,le%20code%20source%20est%20ouvert.
