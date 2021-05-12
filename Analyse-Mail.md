@@ -39,10 +39,10 @@ besoin :
 | Cyrus | Courier Mail Server | Dovecot |
 |:-:|:-:|:-:|
 | Documentation complète  | Documentation normal | Documentation normale |
-| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé |
-| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / |
-| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire |
-| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 # Choix, descriptif précis et justification de la solution
 ## Choix pour le SMTP
 Pour ce qui concerne le serveur SMTP nous utilisé Postfix car ce service est le plus répandu. De plus, la documentation en français nous sera d'une grande utilité surtout qu'il est connu pour être admin friendly. Le fait que le service soit géré par Google nous montre également un certains sérieux dans ce service et il nous assure une certaine qualité. Il est plus lourd que ses concurrents mais la différence n'est pas suffisament grande pour être un réel obstacle. De plus, PostFix est compatible avec le MDA choisi ci dessous.
