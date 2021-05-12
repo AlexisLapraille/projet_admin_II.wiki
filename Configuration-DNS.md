@@ -5,7 +5,7 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 
 ### Voici les fonctionnalités qui fonctionnent :
 #### 1. Création d'un DockerFile
-
+- Donner la version d'Ubuntu
 
 #### 2. Installer Bind9
 
