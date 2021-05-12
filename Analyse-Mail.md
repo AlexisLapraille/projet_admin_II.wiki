@@ -14,8 +14,6 @@ besoin :
 > est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques (courriels) et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
 * Exim
 > est un serveur de messagerie électronique (ou Mail Transfer Agent en anglais) utilisé sur de nombreux systèmes de type UNIX.
-* OpenSMTPD
-> OpenSMTPD (OpenBSD Simple Mail Transfer Protocol Daemon) est un serveur de messagerie électronique et un logiciel libre publié sous licence ISC.
 * Qmail
 > qmail est un serveur de messagerie électronique (Mail Transport Agent) pour Linux et autres dérivés d'Unix, créé par le cryptologue Daniel J. Bernstein. Il permet de mettre en place un service SMTP (Simple Mail Transfert Protocol) permettant l'envoi de courriels.
 * Sendmail
@@ -30,13 +28,13 @@ besoin :
 
 ## Comparatif pour le serveur SMTP
 
-|Bind9| PowerDNS | Dnsmasq |
-|:-:|:-:|:-:|
-| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale |
-| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé |
-| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / |
-| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire |
-| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif |
+| Postfix | Exim | Sendmail | Sendmail | Qmail|
+|:-:|:-:|:-:|:-:|:-:|
+| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale | | |
+| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé | | |
+| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / | | |
+| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire | | |
+| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif | | |
 ## Comparatif pour le POP/IMAP
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
