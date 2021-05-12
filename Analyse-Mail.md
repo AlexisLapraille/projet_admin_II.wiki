@@ -28,13 +28,13 @@ besoin :
 
 ## Comparatif pour le serveur SMTP
 
-| Postfix | Exim | Sendmail | Sendmail | Qmail|
-|:-:|:-:|:-:|:-:|:-:|
-| Documentation complète  | Documentation légère (mais communauté active) | Documentation normale | | |
-| Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé | | |
-| Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / | | |
-| Gratuit + Open source |  Gratuit + Open source | Gratuit + Open source | | |
-| Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif | | |
+| Postfix | Exim | Sendmail | Qmail|
+|:-:|:-:|:-:|:-:|
+| Documentation complète  | Documentation sous forme de pdf | Documentation légère et not friendly  | Documentation légère et not friendly |
+| rapide  |  flexibles et robustes | très lent et complexe et maintenance compliqué | efficace |
+| Gratuit + Open source |  Gratuit + Open source | Gratuit + Open source | pas Open source |
+| sécurisé  | mauvaise sécurité | mauvaise sécurité | sécurisé |
+| TOP 4 use  | Top 4 use | Top 4 use | Top 4 use |
 ## Comparatif pour le POP/IMAP
 |Bind9| PowerDNS | Dnsmasq |
 |:-:|:-:|:-:|
