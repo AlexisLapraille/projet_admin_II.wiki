@@ -6,13 +6,16 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 ### Voici les fonctionnalités qui fonctionnent :
 #### 1. Création d'un DockerFile
 - Donner la version d'Ubuntu
-- Installer Bind9
+- Installer Bind9 et les outils DNS
 - Copier des fichiers de configuration dans le répertoire
 - Ouvrir le port 53 en UDP/TCP
 - Lancer le service
 
 #### 2. Installer Bind9
-
+- `RUN apt-get install -y bind9`
+- `RUN apt-get install -y dnsutils`
+- `RUN apt-get install -y bind9utils`
+- `RUN apt-get install -y bind9-doc`
 
 
 #### 3. Implémenter Bind9
