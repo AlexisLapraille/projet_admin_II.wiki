@@ -6,6 +6,10 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 ### Voici les fonctionnalités qui fonctionnent :
 #### 1. Création d'un DockerFile
 - Donner la version d'Ubuntu
+- Installer Bind9
+- Copier des fichiers de configuration dans le répertoire
+- Ouvrir le port 53 en UDP/TCP
+- Lancer le service
 
 #### 2. Installer Bind9
 
