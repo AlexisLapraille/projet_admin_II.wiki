@@ -19,9 +19,9 @@ Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurat
 
 
 #### 3. Création du fichier db.m1-4.ephec-ti.be
-- Ajout du NS -->   ns      IN     A        135.125.101.243
-- Ajout du serveur web
-- Ajout du serveur mail
+- Ajout du NS --> ns      IN     A        135.125.101.243
+- Ajout du serveur web -->
+- Ajout du serveur mail ->
  
 # Fichiers de configuration
 ### Organisation des fichiers
