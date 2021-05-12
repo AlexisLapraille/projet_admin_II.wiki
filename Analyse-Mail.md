@@ -39,10 +39,10 @@ besoin :
 | Cyrus | Courier Mail Server | Dovecot |
 |:-:|:-:|:-:|
 | Documentation complète  | Documentation normal | Documentation normale |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Gratuit + Open source |  Gratuit + Open source  | Gratuit + Open source |
+| rapide et efficace | / | moderne |
+| sécurisé | / | très sécurisé |
+
 
 http://irp.nain-t.net/doku.php/200messagerie:030postfix3:start
 # Choix, descriptif précis et justification de la solution
