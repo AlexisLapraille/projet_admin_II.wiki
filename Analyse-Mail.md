@@ -22,8 +22,11 @@ besoin :
 > Sendmail est un serveur de messagerie électronique dont le code source est ouvert. Il se charge de la livraison et de l'envoi de courriers électroniques (courriels).
 ## Possibilité pour le POP/IMAP
 * Courier Mail Server
+> The Courier Mail Server is a mail transfer agent (MTA) server that provides SMTP, IMAP, POP3, SMAP, webmail, and mailing list services with individual components. It is best known for its IMAP server component.
 * Cyrus
+> Cyrus IMAP is an email, contacts and calendar server. Cyrus is free and open source.
 * Dovecot
+> Dovecot est un serveur IMAP et POP3 pour les systèmes d'exploitation Unix et dérivés, conçu avec comme premier but la sécurité. Dovecot est distribué en double licence MIT et LGPL-2.1-only.
 
 ## Comparatif pour le serveur SMTP
 ## Comparatif pour le POP/IMAP
@@ -35,10 +38,13 @@ Cyrus
 
 # Éléments de configuration
 
-
-src = https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique
-src = https://fr.wikipedia.org/wiki/Postfix
+source :
+https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique
+https://fr.wikipedia.org/wiki/Postfix
 https://fr.wikipedia.org/wiki/Exim
 https://fr.wikipedia.org/wiki/OpenSMTPD
 https://fr.wikipedia.org/wiki/Qmail#:~:text=qmail%20est%20un%20serveur%20de,permettant%20l'envoi%20de%20courriels.
 https://fr.wikipedia.org/wiki/Sendmail#:~:text=Sendmail%20est%20un%20serveur%20de,le%20code%20source%20est%20ouvert.
+https://en.wikipedia.org/wiki/Courier_Mail_Server
+https://www.cyrusimap.org/
+https://fr.wikipedia.org/wiki/Dovecot
