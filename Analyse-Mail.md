@@ -33,7 +33,7 @@ besoin :
 | Documentation complète  | Documentation légère (mais communauté active) | Documentation normale | | |
 | Très utilisé (70%) | Moyennement utilisé | Moyennement utilisé | | |
 | Toutes les fonctionnalité DNS  | Fonctionne sur l'environnement Unix  | / | | |
-| Serveur autoritaire |  Serveur autoritaire | Pas de serveur autoritaire | | |
+| Gratuit + Open source |  Gratuit + Open source | Gratuit + Open source | | |
 | Résolveur récursif  | Résolveur récursif | Pas de résolveur récursif | | |
 ## Comparatif pour le POP/IMAP
 |Bind9| PowerDNS | Dnsmasq |
