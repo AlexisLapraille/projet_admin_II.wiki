@@ -14,6 +14,9 @@
 
 pour ce qui est des commandes utilisé, vous les trouverez ici cfr [README](https://github.com/AlexisLapraille/projet_admin_II/blob/main/Louis/Web/README.md)
 
+## site web
+http://www.m1-4.ephec-ti.be./ et http://b2b.m1-4.ephec-ti.be./
+
 # Organisation des fichiers
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/web_arboresence.PNG)
@@ -35,6 +38,6 @@ Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l`
 * journalctl = observer les logs
 * apachectl = check les configuration d'apache
 
-* creation d'un virtualhost <br></br>
+
 source : https://www.digitalocean.com/community/tutorials/how-to-troubleshoot-common-apache-errors
 source: https://openclassrooms.com/fr/courses/857447-apprenez-le-fonctionnement-des-reseaux-tcp-ip/857445-le-service-web
