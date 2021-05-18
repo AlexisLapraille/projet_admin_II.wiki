@@ -70,6 +70,7 @@
 * Pour voir tous les container : `docker ps -a` ou `docker container ls`
 * Pour voir les image : `docker image ls`
 * Pour voir les image : `docker image ls`
+* Pour voir les image : `docker image ls`
 * 
 
 # Organisation des configurations pour arrêter les services
