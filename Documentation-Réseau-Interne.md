@@ -1,6 +1,12 @@
 # Organisation des configurations de démarrage des services et creation
 
 ## Resolveur
+### Par quoi commencé
+
+1. SOA
+2. RESOLVER
+3. ERP
+4. USER
 
 ### Commande utilisé
 
@@ -64,6 +70,28 @@
 
 1. Run l'image:
 `docker run -it --rm -d --network reseau-intern --ip 172.16.2.3 --name web-intern loulou42/web-intern-adminproject`
+
+## USER
+### Commande utilisé
+
+
+1. Créer un reseau pour docker (si pas deja fait):
+`docker network create --driver bridge --subnet 172.16.2.0/24 --gateway 172.16.2.254 reseau-intern`
+
+1. Si vous n'ètes pas sure vous pouvez checker avec: 
+`docker inspect network reseau-interne`
+
+1. Commande pour construire l'image: 
+`docker build -t user .`
+
+1. Tag l'image : 
+`docker tag web-intern loulou42/user-adminproject`
+
+1. Push l'image sur le hub: 
+`docker push loulou42/user-adminproject`
+
+1. Run l'image:
+`docker run -it --rm -d --network reseau-intern --ip 172.16.128.5 --dns 172.16.128.2 --name user loulou42/user-adminproject`
 
 ## Debuging
 ### Toutes les commande de base
