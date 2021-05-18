@@ -68,10 +68,10 @@
 ## Debuging
 ### Toutes les commande de base
 * Pour voir tous les container : `docker ps -a` ou `docker container ls`
-* Pour voir les image : `docker image ls`
-* Pour voir les image : `docker image ls`
-* Pour voir les image : `docker image ls`
-* 
+* Pour kill une image  : `docker image rm [image ID] --force`
+* Pour kil un container : `docker container stop [container NAME]` ou `docker rm [container ID]`
+* Pour voir tous les réseau : `docker network ls`
+* Pour voir un certain réseau : `docker inspect network [nom network]`
 
 # Organisation des configurations pour arrêter les services
 
