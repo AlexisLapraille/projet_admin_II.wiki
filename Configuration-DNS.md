@@ -45,3 +45,10 @@ vous trouverez toutes les commandes dans ce fichier [ReadMe](https://github.com/
 #### Fichiers de zones
 Le fichier de zone se trouve dans le répertoire "/etc/bind/zones/" pour rassembler tous les fichiers de zones dans un seul et même répertoire.
 Ce fichier permettra au serveur DNS de traduire un nom d'hôte qui se trouve dans sa zone en adresse IP.
+
+### network
+
+![image](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/dmz.PNG)
+
+
+Statue : finalisé
