@@ -65,6 +65,8 @@
 1. Run l'image:
 `docker run -it --rm -d --network reseau-intern --ip 172.16.2.3 --name web-intern loulou42/web-intern-adminproject`
 
+## debuging
+
 
 # Organisation des configurations pour arrêter les services
 
