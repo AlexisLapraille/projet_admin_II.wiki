@@ -47,17 +47,9 @@ besoin :
 http://irp.nain-t.net/doku.php/200messagerie:030postfix3:start
 # Choix, descriptif précis et justification de la solution
 ## Choix pour le SMTP
-Pour ce qui concerne le serveur SMTP nous utilisé Postfix car ce service est le plus répandu. De plus, la documentation en français nous sera d'une grande utilité surtout qu'il est connu pour être admin friendly. Le fait que le service soit géré par Google nous montre également un certains sérieux dans ce service et il nous assure une certaine qualité. Il est plus lourd que ses concurrents mais la différence n'est pas suffisament grande pour être un réel obstacle. De plus, PostFix est compatible avec le MDA choisi ci dessous.
+Pour ce qui concerne le serveur SMTP nous utiliserons Postfix car ce service est le plus répandu. De plus, la documentation en français nous sera d'une grande utilité surtout qu'il est connu pour être admin friendly. Le fait que le service soit géré par Google nous montre également un certains sérieux dans ce service et il nous assure une certaine qualité. Il est plus lourd que ses concurrents mais la différence n'est pas suffisament grande pour être un réel obstacle. De plus, PostFix est compatible avec le MDA choisi ci dessous.
 ## Choix pour le POP/IMAP 
-Cyrus
-Pour passer à l'étape supérieure, celle qui consiste à pouvoir « facilement » gérer :
-
-plusieurs domaines de messagerie sur la même structure ;
-plusieurs centaines de comptes de messagerie ;
-les alias ;
-les redirections ;
-d'autres choses encore…
-
+Pour ce qui concerne le serveur POP/IMAP nous utiliserons Dovecot car cette un serveur de messagerie open source IMAP et POP3 pour les systèmes de type Linux / UNIX, qui possèdent une grande sécurité (raison recueille de vulnérabilité disponible). Dovecot peut etre utilié dans les petites et grandes installations, ce qui nous arrange bien. Il est rapide, simple à configurer, ne nécessite aucune administration particulière, en plus d'être moderne et de posséder un documentation correct.
 # Éléments de configuration
 
 source :
