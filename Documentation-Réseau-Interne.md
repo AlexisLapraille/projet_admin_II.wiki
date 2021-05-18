@@ -179,3 +179,7 @@ config :
 log : 
 * /var/log/apache
 * /var/log/php
+
+## Erreur fréquente
+
+
