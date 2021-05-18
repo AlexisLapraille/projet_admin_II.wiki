@@ -185,4 +185,4 @@ log :
 * un port est deja utilisé par un container
 * une erreur ou oublie dans la ligne de commande du run (pour démarrer le service)
 * l'utilisation du port 53
-* autoriser des query depuis un groupe d'utilsateur 
+* autoriser des query depuis un groupe d'utilisateur 
