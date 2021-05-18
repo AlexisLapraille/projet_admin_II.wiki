@@ -12,7 +12,7 @@
 
 ## Commande utilisé
 
-pour ce qui est des commandes utilisé, vous les trouverez ici README.md 
+pour ce qui est des commandes utilisé, vous les trouverez ici cfr [README](https://github.com/AlexisLapraille/projet_admin_II/code/Analyse-DNS#el%C3%A9ments-de-configuration)
 
 # Organisation des fichiers
 
