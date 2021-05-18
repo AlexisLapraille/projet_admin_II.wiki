@@ -2,6 +2,8 @@
 # Etat de fonctionnement
 
 Toutes les fonctionnalités ont été configurées (cfr [Eléments de configurations](https://github.com/AlexisLapraille/projet_admin_II/wiki/Analyse-DNS#el%C3%A9ments-de-configuration)).
+## Les commandes utilisé pour faire fonctionner et démarrer le service
+vous trouverez toutes les commandes dans ce fichier [ReadMe](https://github.com/AlexisLapraille/projet_admin_II/blob/main/Louis/BIND9/README.md)
 
 ### Voici les fonctionnalités qui fonctionnent :
 #### 1. Création d'un DockerFile
