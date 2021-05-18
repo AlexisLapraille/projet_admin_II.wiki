@@ -129,7 +129,10 @@ En cas de dysfonctionnement :
 commande : 
 * vérifier la connexion entre deux entités à l'aide de la commande : `ping`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
 * vérifier si les ports sont bien ouvert : `nmap`
+utilisation : nmap localhost
+* `curl`
 
 config : 
 * vérifier les config du résolveur : 
