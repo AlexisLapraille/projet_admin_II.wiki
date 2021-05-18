@@ -143,7 +143,16 @@ utilisation : `nmap localhost`
 
 * `sudo systemctl stop httpd`
 * `sudo service httpd stop` (ancien version)
+
 # Maintenance
+## mise a jour du resolver ou du soa
+
+1. arrêter d'abord le service  : `systemctl stop named`
+1. checker si le service est donne : `ps -a` et `nmap localhost` (pouvoir si le port est up ou pas)
+1. update le service : `apt update`
+1. update : `apt-get install --only-upgrade bind9`
+1. restart le service :   `systemctl start named`
+## mise a jour du web interne 
 
 
 # Troubleshooting
