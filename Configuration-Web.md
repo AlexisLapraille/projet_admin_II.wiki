@@ -10,6 +10,10 @@
 * Executer des commande dans un container : `docker exec -it [container-name] bash`
 * Chercher une image sur dockerhub : `docker pull AlexisLapraille/projet-admin-2:[tag-name]`
 
+## Commande utilisé
+
+pour ce qui est des commandes utilisé, vous les trouverez ici README.md 
+
 # Organisation des fichiers
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/web_arboresence.PNG)
