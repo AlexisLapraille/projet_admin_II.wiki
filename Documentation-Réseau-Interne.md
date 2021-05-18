@@ -1,11 +1,32 @@
 # Organisation des configurations de démarrage des services et creation
 
 ## Resolveur
-### Par quoi commencé
+### Par quoi commencé !
 
 1. SOA
+> après avoir effectuer toutes les commandes dans l'ordre vous pouvez utilisé les commande suivant 
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
+* vérifier si les ports sont bien ouvert : `nmap`
+utilisation : `nmap localhost`
+* regarder si les service tourne `sudo service --status-all`
+
 2. RESOLVER
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
+* vérifier si les ports sont bien ouvert : `nmap`
+utilisation : `nmap localhost`
+* regarder si les service tourne `sudo service --status-all`
 3. ERP
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
+* vérifier si les ports sont bien ouvert : `nmap`
+utilisation : `nmap localhost`
+* regarder si les service tourne `sudo service --status-all`
+* l'utilisation du curl `curl -I http://www.m1-4.ephec-ti.be./`
 4. USER
 
 ### Commande utilisé
@@ -107,11 +128,16 @@
 
 * `ps -a `
 * `kill id`
+* `systemctl stop named `
+* `docker image rm [image ID] --force`
+* 
 
 ## SOA
 
 * `ps -a `
 * `kill id`
+* `systemctl stop named `
+
 
 ## WEB
 
@@ -127,13 +153,13 @@
 En cas de dysfonctionnement :
 
 commande : 
-* vérifier la connexion entre deux entités à l'aide de la commande : `ping`
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
 utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
 * vérifier si les ports sont bien ouvert : `nmap`
-utilisation : nmap localhost
-* `curl`
-
+utilisation : `nmap localhost`
+* regarder si les ervice tourne `sudo service --status-all`
+* utilisation cette commande pour le web `curl`
 config : 
 * vérifier les config du résolveur : 
 - `named-checkconf /etc/bind/named.conf`
