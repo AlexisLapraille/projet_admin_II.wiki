@@ -65,8 +65,12 @@
 1. Run l'image:
 `docker run -it --rm -d --network reseau-intern --ip 172.16.2.3 --name web-intern loulou42/web-intern-adminproject`
 
-## debuging
-
+## Debuging
+### Toutes les commande de base
+* Pour voir tous les container : `docker ps -a` ou `docker container ls`
+* Pour voir les image : `docker image ls`
+* Pour voir les image : `docker image ls`
+* 
 
 # Organisation des configurations pour arrêter les services
 
