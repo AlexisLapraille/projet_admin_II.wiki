@@ -137,6 +137,16 @@ CMD named -g
 **Arborescence de fichier **
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/bind%20arborescences.PNG)
+## configurer bind 
+### Par quoi commencé !
+> après avoir effectuer toutes les commandes dans l'ordre vous pouvez utilisé les commande suivant 
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
+* vérifier si les ports sont bien ouvert : `nmap`
+utilisation : `nmap localhost`
+* regarder si les service tourne `sudo service --status-all`
+
 
 ## Commande utiles pour le service DNS
 **Ajouter**  
