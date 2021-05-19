@@ -16,34 +16,14 @@ include "/etc/bind/named.conf.local";
 ```       
 
 2. **named.conf.local** : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
-
-_exemple_   
+ 
 ```
-// Gérer les fichiers de logs
-include "/etc/bind/named.conf.log";
+/ Ajout d'une zone DNS à BIND9 pour le transformer en serveur maitre primaire
 
-// Gestion du domaine example.com
-// ------------------------------
-//  - Le serveur est défini comme maître sur ce domaine
-//  - Il n'y a aucun forwarder pour ce domaine car nous avons la main mise dessus.
-//    Pour tous les autres domaines, nous utiliserons le forwarder mentionné dans *named.conf.options*
-//  - Les entrees sur le domaine peuvent être ajoutées dynamiquement avec le clef ns-example-com_rndc-key
-zone "example.com" {
-        type master;
-        file "/var/cache/bind/db.example.com";
-        forwarders {};
-        allow-update { key ns-example-com_rndc-key; };
+zone "m1-4.ephec-ti.be" {
+    type master;
+    file "/etc/bind/zones/db.m1-4.ephec-ti.be";
 };
-zone "0.168.192.in-addr.arpa" {
-        type master;
-        file "/var/cache/bind/db.example.com.inv";
-        forwarders {};
-        allow-update { key ns-example-com_rndc-key; };
-};
-
-// Consider adding the 1918 zones here, if they are not used in your
-// organization
-include "/etc/bind/zones.rfc1918";
 ```       
 
 3. **named.conf.option** : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
