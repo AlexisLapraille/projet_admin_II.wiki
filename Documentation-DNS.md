@@ -3,8 +3,7 @@
 ## Organisation des configurations
 - Tout les fichiers de configurations du DNS se situent dans le répertoire **etc**
 1. **named.conf** : Ce fichier est le fichier de configuration principal du serveur DNS.
-
-_exemple d'un fichier named.conf_      
+   
 ```
 // This is the primary configuration file for the BIND DNS server named.
 #Ce fichier est le fichier de configuration du serveur DNS.
