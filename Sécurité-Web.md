@@ -13,10 +13,10 @@ Sécurité Une mauvaise configuration survient lorsque les paramètres de sécur
 
 Mauvaise configuration du serveur ou de l’application Web entraînant diverses failles:
 
-* Débogage activé.
-* Autorisations de dossier incorrectes.
-* Utilisation de comptes ou de mots de passe par défaut.
-* Pages de configuration / configuration activées.
+1. Débogage activé.
+1. Autorisations de dossier incorrectes.
+1. Utilisation de comptes ou de mots de passe par défaut.
+1. Pages de configuration / configuration activées.
 
 - `Utilisation de composants avec des vulnérabilités connues` : 
 
