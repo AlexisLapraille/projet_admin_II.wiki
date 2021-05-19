@@ -1,1 +1,1 @@
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/shema-m1-4.PNG)
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/shema%20fin.png)
