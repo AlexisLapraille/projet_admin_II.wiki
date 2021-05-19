@@ -28,67 +28,53 @@ zone "m1-4.ephec-ti.be" {
 
 3. **named.conf.option** : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
 
-
-_exemple_  
 ```
+//Ce fichier contient l'ensemble des options de configuration du serveur DNS. 
 options {
-        directory "/var/cache/bind";
+	directory "/var/cache/bind";
+	
+	querylog yes;
+	listen-on port 53 { any; };
+	listen-on { any; };
+	allow-query { any; };
 
-        // Port d'échange entre les serveurs DNS
-        query-source address * port *;
+	// If there is a firewall between you and nameservers you want
+	// to talk to, you may need to fix the firewall to allow multiple
+	// ports to talk.  See http://www.kb.cert.org/vuls/id/800113
 
-        // Transmettre les requêtes à 192.168.1.1 si ce serveur ne sait pas résoudre ces adresses.
-        // On pourrait aussi bien renseigner les serveurs DNS du FAI plutôt que de renseigner
-        // l'adresse IP du routeur (xxxbox)
-        forward only;
-        forwarders { 192.168.1.1; };
+	// If your ISP provided one or more IP addresses for stable 
+	// nameservers, you probably want to use them as forwarders.  
+	// Uncomment the following block, and insert the addresses replacing 
+	// the all-0's placeholder.
 
-        auth-nxdomain no;    # conform to RFC1035
+	//forwarders {
+	// 	0.0.0.0;
+	//};
 
-        // À partir de 9.9.5 ARM, désactiver le scan des interfaces pour éviter l'arrêt inopiné de l'écoute
-        interface-interval 0;
-        // Ecouter sur les interfaces locales uniquement (IPV4)
-        listen-on-v6 { none; };
-        listen-on { 127.0.0.1; 192.168.0.1; };
+	//dnssec-enable yes;
+  	//dnssec-validation auto;
+  	//dnssec-lookaside auto;
 
-        // Ne pas transférer les informations de zones aux DNS secondaires
-        allow-transfer { none; };
+	
 
-        // Accepter les requêtes pour le réseau interne uniquement
-        allow-query { internals; };
+	
 
-        // Autoriser les requêtes récursives pour les hôtes locaux
-        allow-recursion { internals; };
+    recursion no;
+    allow-transfer { none; };
 
-        // Ne pas rendre publique la version de BIND
-        version none;
+
+
+
+	//========================================================================
+	// If BIND logs error messages about the root key being expired,
+	// you will need to update your keys.  See https://www.isc.org/bind-keys
+	//========================================================================
+	
+    
 };
 ```       
 
-4. **named.conf.default_zones**
 
-
-_exemple_      
-```       
-// be authoritative for the localhost forward and reverse zones, and for
-// broadcast zones as per RFC 1912
-zone "localhost" {
-        type master;
-        file "/etc/bind/db.local";
-};
-zone "127.in-addr.arpa" {
-        type master;
-        file "/etc/bind/db.127";
-};
-zone "0.in-addr.arpa" {
-        type master;
-        file "/etc/bind/db.0";
-};
-zone "255.in-addr.arpa" {
-        type master;
-        file "/etc/bind/db.255";
-};  
-```
 
 
 **Arborescence**
