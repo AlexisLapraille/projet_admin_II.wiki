@@ -60,14 +60,6 @@ Les dossiers web seront accessibles seulement aux utilisateurs concernés. Cela 
 
 Pour éviter des injections SQL, les accès à la base de données se fera par des paramètres. Cela se fera avec la fonction `bind_params`. Cette fonction permet de rajouter des paramètres à des scripts SQL. Ce qui rend l'injection SQL plus compliquée.
 
-## Configuration des contre-mesures mises en places
-### 1. 
-
-### 2. 
-
-### 3. 
-
-### 4. 
 
 
 
