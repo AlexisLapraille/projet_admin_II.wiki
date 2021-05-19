@@ -6,31 +6,14 @@
 
 _exemple d'un fichier named.conf_      
 ```
-// Gérer les acls
-acl internals { 127.0.0.0/8; 192.168.0.0/24; };
+// This is the primary configuration file for the BIND DNS server named.
+#Ce fichier est le fichier de configuration du serveur DNS.
 
-// Charger les options
 include "/etc/bind/named.conf.options";
+#Ce fichier contient l'ensemble des options de configuration du serveur DNS. 
 
-// Déclaration de la clef TSIG utilisée pour la mise à jour dynamique
-include "/etc/bind/ns-example-com_rndc-key";
-
-// Configurer le canal de communication pour administrer BIND9 avec rndc
-// Par défaut, la clef est située dans le fichier rndc.key et utilisée par
-// rndc et bind9 sur localhost
-controls {
-        inet 127.0.0.1 port 953 allow { 127.0.0.1; };
-};
-
-// prime the server with knowledge of the root servers
-zone "." {
-        type hint;
-        file "/etc/bind/db.root";
-};
-
-
-include "/etc/bind/named.conf.default-zones";
 include "/etc/bind/named.conf.local";
+#Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
 ```       
 
 2. **named.conf.local** : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
