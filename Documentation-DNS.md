@@ -201,6 +201,7 @@ _commande : "nom serveur" IN "type d'adresse" "ip"_
 ## Mise à jour
 - apt-get update
 - apt-get upgrade
+# Troubleshooting
 ## Procédures et collecte d'information
 
 En cas de dysfonctionnement :
