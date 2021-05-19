@@ -38,6 +38,10 @@ Pour accéder au log, il suffit de taper : `docker exec -it [id] bash -l`
 * journalctl = observer les logs
 * apachectl = check les configuration d'apache
 
+### network
+
+![image](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/dmz.PNG)
+
 
 source : https://www.digitalocean.com/community/tutorials/how-to-troubleshoot-common-apache-errors
 source: https://openclassrooms.com/fr/courses/857447-apprenez-le-fonctionnement-des-reseaux-tcp-ip/857445-le-service-web
