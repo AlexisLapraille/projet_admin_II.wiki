@@ -18,6 +18,18 @@ Mauvaise configuration du serveur ou de l’application Web entraînant diverses
 * Utilisation de comptes ou de mots de passe par défaut.
 * Pages de configuration / configuration activées.
 
+- `Utilisation de composants avec des vulnérabilités connues` : 
+
+De nos jours, même les sites Web simples tels que les blogs personnels ont beaucoup de   dépendances .
+
+Nous pouvons tous convenir que le fait de ne pas mettre à jour tous les logiciels du backend et du front-end d’un site Web entraînera sans aucun doute de lourdes menaces pour la sécurité, le plus tôt possible.
+
+Par exemple, notre   rapport de site Web piraté pour 2017   a une section dédiée autour des CMS obsolètes. Ce rapport montre qu’au moment de l’infection:
+
+3% des sites Web WordPress étaient obsolètes;
+8% de Joomla!les sites Web étaient obsolètes;
+3% des sites Web Drupal étaient obsolètes;
+3% dessites Web Magento étaient obsolètes.
 ## Contre-mesures possibles
 - Mettre en place un échange crypté entre client et web service (HTTPS).
 
