@@ -8,6 +8,7 @@
 
 - `Vol des sessions` : Le danger principal repose sur le fait que l'échange entre le client et le fournisseur ne soit pas crypté. Le risques est donc que la personne qui "écoute" peut facilement intercepter les informations et se faire passer pour le client.
 - `Mauvaises configurations de sécurité` : 
+
 Sécurité Une mauvaise configuration survient lorsque les paramètres de sécurité sont définis, mis en œuvre et conservés par défaut. Une bonne sécurité nécessite une configuration sécurisée définie et déployée pour l’application, le serveur Web, le serveur de base de données et la plate-forme. Il est également important que le logiciel soit à jour.
 
 Mauvaise configuration du serveur ou de l’application Web entraînant diverses failles:
