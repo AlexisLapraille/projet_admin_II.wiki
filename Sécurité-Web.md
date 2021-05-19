@@ -62,6 +62,6 @@ Pour éviter des injections SQL, les accès à la base de données se fera par d
 
 
 
-
+https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04-fr
 
 ###### Les [sources](https://github.com/AlexisLapraille/projet_admin_II/wiki/Bibliographie#s%C3%A9curit%C3%A9) pour cette page.
