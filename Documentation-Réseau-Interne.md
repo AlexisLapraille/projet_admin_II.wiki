@@ -1,6 +1,5 @@
 # Organisation des configurations de démarrage des services et creation
 
-## Resolveur
 ### Par quoi commencé !
 
 1. SOA
@@ -29,6 +28,7 @@ utilisation : `nmap localhost`
 * l'utilisation du curl `curl -I http://www.m1-4.ephec-ti.be./`
 4. USER
 
+## Resolveur
 ### Commande utilisé
 
 1. Créer un reseau pour docker (si pas deja fait):
