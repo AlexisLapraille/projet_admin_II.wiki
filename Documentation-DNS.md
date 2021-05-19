@@ -213,13 +213,10 @@ utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
 * vérifier si les ports sont bien ouvert : `nmap`
 utilisation : `nmap localhost`
 * regarder si les ervice tourne `sudo service --status-all`
-* utilisation cette commande pour le web `curl`
+
 config : 
-* vérifier les config du résolveur : 
-- `named-checkconf /etc/bind/named.conf`
-* vérifier les config du SOA : 
-- `named-checkconf /etc/bind/named.conf`
-- `named-checkconf /etc/bind/master/site`
+* vérifier les config de bind: 
+- `named-checkconf /etc/bind/named.conf` et un d'autre commande named-checkconf
 
 log : 
 * /var/log/apache
