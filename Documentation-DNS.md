@@ -138,7 +138,9 @@ CMD named -g
 
 ![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/bind%20arborescences.PNG)
 ## configurer bind 
+
 ### Par quoi commencé !
+suivre le fichier 
 > après avoir effectuer toutes les commandes dans l'ordre vous pouvez utilisé les commande suivant 
 * vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
 * effectuer des requêtes DNS à l'aide de la commande : `dig`
