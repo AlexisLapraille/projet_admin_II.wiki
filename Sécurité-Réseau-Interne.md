@@ -48,3 +48,4 @@ Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pou
 1. Mécanisme de contrôle d'accès fiable. (réalisé)
 1. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité. (réalisé)
 source : https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
+source : https://avengering.com/examiner-les-10-principaux-risques-de-securite-lies-a-owasp/
