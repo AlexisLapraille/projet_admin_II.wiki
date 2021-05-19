@@ -102,7 +102,37 @@ voip    IN     A        135.125.101.243
 
 
 ```
+## dockerfile 
 
+```
+# La version d'ubuntu tirée du site, bionic = 18.04
+FROM ubuntu:bionic
+
+# Update de bind au cas ou, eviter des failles sécurité
+RUN apt-get update && apt-get upgrade -y
+
+# Installation de bind9 et des outils dns
+RUN apt-get install -y bind9
+RUN apt-get install -y dnsutils
+RUN apt-get install -y bind9utils
+RUN apt-get install -y bind9-doc
+
+# Copie de nos fichiers de configuration
+COPY named.conf /etc/bind/
+COPY named.conf.options /etc/bind/
+COPY named.conf.local /etc/bind/
+COPY named.conf.log /etc/bind/
+COPY db.m1-4.ephec-ti.be /etc/bind/zones/
+
+# Ouverture du port 53 en UDP/TCP
+EXPOSE 53/udp
+EXPOSE 53/tcp
+
+# Lancement du service dns 
+CMD named -g
+
+
+```
 
 **Arborescence**
 
