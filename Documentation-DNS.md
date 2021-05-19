@@ -201,12 +201,36 @@ _commande : "nom serveur" IN "type d'adresse" "ip"_
 ## Mise à jour
 - apt-get update
 - apt-get upgrade
-## Troubleshooting
-- Chemin des logs : "/var/log"
-- Voir tout les logs : ls
-- Afiicher un log : cat "xxx.log"
-## Erreur fréquentes
-- (type d'erreur) -> (solution/comment les corriger)
+## Procédures et collecte d'information
+
+En cas de dysfonctionnement :
+
+commande : 
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]`
+* effectuer des requêtes DNS à l'aide de la commande : `dig`
+utilisation : `dig @[135.125.101.243] [nom-de-domaine]`
+* vérifier si les ports sont bien ouvert : `nmap`
+utilisation : `nmap localhost`
+* regarder si les ervice tourne `sudo service --status-all`
+* utilisation cette commande pour le web `curl`
+config : 
+* vérifier les config du résolveur : 
+- `named-checkconf /etc/bind/named.conf`
+* vérifier les config du SOA : 
+- `named-checkconf /etc/bind/named.conf`
+- `named-checkconf /etc/bind/master/site`
+
+log : 
+* /var/log/apache
+* /var/log/php
+
+## Erreur fréquente
+
+* un port est deja utilisé par un container
+* une erreur ou oublie dans la ligne de commande du run (pour démarrer le service)
+* l'utilisation du port 53
+* autoriser des query depuis un groupe d'utilisateur 
+
 
 https://wiki.debian.org/fr/Bind9#Disposition_r.2BAOk-seau
 https://wiki.debian.org/fr/Bind9
