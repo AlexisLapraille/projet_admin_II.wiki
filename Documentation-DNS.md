@@ -134,9 +134,9 @@ CMD named -g
 
 ```
 
-**Arborescence**
+**Arborescence de fichier **
 
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/organisationBind.PNG)
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/bind%20arborescences.PNG)
 
 ## Commande utiles pour le service DNS
 **Ajouter**  
