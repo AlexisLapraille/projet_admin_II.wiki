@@ -32,6 +32,7 @@ changements nécessaires
 deux sites puissent se contacter en utilisant le nouveau plan d’adressage interne.
 Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnalités supplémentaires, comme par exemple la visio-conférence ou l’utilisation de téléphones ou de passerelles SIP vers la téléphonie classique.
 
+----
 
 # Besoins Techniques
 
@@ -40,6 +41,7 @@ Enfin, de manière secondaire, il vous est demandé d’explorer des fonctionnal
 * Configurer le service DNS pour qu'il répartisse correctement les appels en fonction du destinataire,            
 * Allouer un espace de stockage pour les boîtes vocales d'employés,           
 * Etablir un plan d'adressage qui correspond aux besoins de l'entreprise.           
+----
 
 # Solutions Possibles
 
@@ -47,14 +49,57 @@ Pour se faire un faut alors configurer un serveur qui puisse gérer les communic
 - Asterisk    
 - Elastix     
 - Sipxcom    
-- FreePBX
-- 3CX   
 - RingCentral Office
 
 Que nous allons comparer ci-dessous.
 
 
 # Comparatif
+| \                         | Asterisk                                                                                        | Elastix/3cx                                                            | sipXcom                                                                                                       | RingCentral                                                                                 |
+|---------------------------|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| Prix                      | GRATUIT                                                                                         | Première année gratuite ~1€/mois/utilisateur (standard-pro-enterprise) | Essai gratuit, prix augmente selon  nombre d'utilisateur                                                      | de 11€ à 34€/mois/utilisateur  en fonction de la charge nécessaire                          |
+| Messages Vocaux           | ok                                                                                              | ok                                                                     | ok                                                                                                            | ok                                                                                          |
+| Documentation             | complète                                                                                        | limitée                                                                | complète                                                                                                      | complète                                                                                    |
+| Popularité                | 2m de dl/année 1m de serveurs dans le monde 86K membres de la commu 170 pays avec installations | peu connu mais en croissance                                           | pas très connu et généralement  très mal notée niveau qualité d'expérience utilisateur et  performance global | Généralement utilisé par de grosses  entreprises. Très bonne qualité mais relativement cher |
+| Utilsation sur smartphone | ok                                                                                              | ok                                                                     | x                                                                                                             | ok                                                                                          |
+| Interface graphique       | ok                                                                                              | ok                                                                     | ok                                                                                                            | ok                                                                                          |
+| Support client            | chat mondial avec plein d'utilisateur d'asterisk pour s'échanger des informations et des Forums | Aide limitée                                                           | Aide limitée                                                                                                  | 24/7                                                                                        |
+
+
 # Choix 
+
+Le cout que représente l'utilisation d'un service VoIP est une des majeures caractéristiques
+prisent en compte au vue de la taille de l'entreprise Woodytoys. Asterisk étant gratuit et simple
+d'utilisation, elle représente la solution idéale niveau rapport qualité/prix. Le fait qu'en plus de
+ça documentation est complète et répandue, ça nous conforte dans l'idée que c'est la bonne solution.
+Asterisk étant fiable et reconnu comme performant il nous semble évident que c'est le bon choix.
+
+
 # Plan d'adressage
+
+| Département        | Numéro | Informations                                                                                |
+|--------------------|--------|---------------------------------------------------------------------------------------------|
+| Secrétariat        | 100    | dispo depuis l'extérieur et peut appeler vers l'extérieur                                   |
+| Direction          | 200    | appels filtrés par la secrétaire et peut appeler vers l'extérieur                           |
+| Compta 1           | 300    | dispo depuis l'extérieur, peut appeler vers l'extérieur et ne peut pas appeler la direction |
+| Compta 2           | 301    | dispo depuis l'extérieur, peut appeler vers l'extérieur et ne peut pas appeler la direction |
+| Compta 1 et 2      | 302    | dispo depuis l'extérieur, peut appeler vers l'extérieur et ne peut pas appeler la direction |
+| Hangar (ouvriers)  | 400    | peuvent seulement joindre intra entreprise                                                  |
+| Atelier (ouvriers) | 500    | peuvent seulement joindre intra entreprise                                                  |
+| Voicemail          | 600    | x                                                                                           |
+| Commerciaux        | 700    | dispo depuis l'extérieur, peut appeler vers l'extérieur et ne peut pas appeler la direction |
+
 # Sources
+https://www.asterisk.org/          
+https://www.asterisk.org/community/documentation/          
+https://www.elastix.org/         
+https://www.saashub.com/compare-asterisk-vs-sipxcom          
+https://www.saashub.com/compare-asterisk-vs-elastix     
+https://www.saashub.com/compare-ringcentral-vs-asterisk         
+https://fr.altapps.net/soft/elastix                                 
+https://www.3cx.com/ordering/pricing/         
+https://www.comparatif-logiciels.fr/logiciel/sipxcom/         
+http://sipxcom.org/         
+http://wiki.ezuce.com/display/sipXcom/sipXcom+18.04        
+https://www.ringcentral.fr/         
+https://www.ringcentral.fr/office/plansandpricing.html#office         
