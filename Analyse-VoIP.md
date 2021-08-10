@@ -65,7 +65,9 @@ Que nous allons comparer ci-dessous.
 | Interface graphique       | ok                                                                                              | ok                                                                     | ok                                                                                                            | ok                                                                                          |
 | Support client            | chat mondial avec plein d'utilisateur d'asterisk pour s'échanger des informations et des Forums | Aide limitée                                                           | Aide limitée                                                                                                  | 24/7                                                                                        |
 
-
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/asterisk%20vs%20elastix.PNG)
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/asterisk%20vs%20ringcentral.PNG)
+![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/asterisk%20vs%20sipXcom.PNG)
 # Choix 
 
 Le cout que représente l'utilisation d'un service VoIP est une des majeures caractéristiques
