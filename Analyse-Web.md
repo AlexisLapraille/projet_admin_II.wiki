@@ -6,19 +6,23 @@
 
 _NB : "Le code source de ces trois sites est préexistant, il s’agit d’un site statique en HTML/CSS pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le site de vente en ligne."_
 
+Donc un logiciel permettant : 
+- de gérer plusieurs sites webs      
+- d'interagir des APIs       
+- d'interagir avec une base de données    
 
-## Solutions possibles et comparatifs
-- Apache, Nginx, Tomcat, NodeJs, Lighttpd. Il existe plein d'offres différentes pour ce qui est des serveurs Web. Je vais surtout me concentrer sur deux d'entre eux.
 
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/comparatifApNg.PNG)
+## Solutions possibles
 
-src        
-https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm         
-https://kinsta.com/fr/blog/nginx-vs-apache/
+- Apache : Apache est un logiciel de serveur web gratuit et open-source qui alimente environ 46% des sites web à travers le monde. Le nom officiel est Serveur Apache HTTP et il est maintenu et développé par Apache Software Foundation. Il permet aux propriétaires de sites web de servir du contenu sur le web. C’est l’un des serveurs web les plus anciens et les plus fiables avec une première version sortie il y a plus de 20 ans, en 1995.    
+- Ngnix :  C'est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme reverse proxy, cache HTTP, et load balancer. Ses racines sont dans l’optimisation des performances à l’échelle, NGINX surpasse souvent d’autres serveurs web populaires dans les tests de benchmarks, en particulier dans les situations avec un contenu statique et/ou des requêtes simultanées élevées
+
+## Comparatif   
+
 
 ## Solution choisie
 
-Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. Faisant partie d'une suite de logiciel appelée LAMP (Linux Apache MySql Php) il nous parait encore plus adéquat. L'avantage de la documentation poussée et de sa popularité joue un rôle primordial dans notre choix de laisser tomber Nginx.
+Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. L'avantage de la documentation poussée et de sa popularité joue un rôle primordial dans notre choix de laisser tomber Nginx qui peut se montrer . 
 
 ## Configuration/Implémentation
 
@@ -33,18 +37,19 @@ Arborescence :
 
 **apache2.conf** est le fichier de configuration principal. Il rassemble les éléments en incluant tous les fichiers de configuration restants lors du démarrage du serveur Web.      
 
-**ports.conf** est toujours inclus à partir du fichier de configuration principal. Il est utilisé pour déterminer les ports d'écoute pour les connexions entrantes, et ce fichier peut être personnalisé à tout moment.
+**ports.conf** est toujours inclus à partir du fichier de configuration principal. Il est utilisé pour déterminer les ports d'écoute pour les connexions entrantes, et ce fichier peut être personnalisé à tout moment. 
 
 --------------------------------------------------------------------------------------
 
 
-**sources**           
+## Sources           
 http://guillaume-cortes.fr/serveur-nginx-debian-9/        
 https://web.developpez.com/tutoriels/creer-serveur-web-nginx-php-mariadb/          
 http://www.ocean.fsu.edu/
-
-
-
-
+https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/
+https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm         
+https://kinsta.com/fr/blog/nginx-vs-apache/
+https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
+https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
 
 
