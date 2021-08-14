@@ -20,7 +20,7 @@ Donc un logiciel permettant :
 ## Comparatif   
 Apache vs Nginx
 
-Apache permet de configurer facilement son serveur web à l'aide du fichier ".htaccess". Il existe de nombreuse manière de configurer, de modifier et de travailler avec ce fichier car il offre une grande flexibilité pour configurer la façon dont apache traite les requête entrantes (redirection, modification URL, limites de mémoire, protection de répertoires…). Cependant Nginx ne prend pas en charge ce genre de fichier. Il est aussi important de noter qu'un des avantages principaux d'Apache est qu'il est possible de configurer un fichier ".htaccess" pour chaque niveau ou répertoire de l'arborescence. Apache permet aussi de faire du multisite et de mutualisé les ressources de serveurs sur lequel Apache tourne. Attention toute fois, cette flexibilité a un coût, chaque fichier de configuration impact la performance du serveur. 
+Apache permet de configurer facilement son serveur web à l'aide du fichier ".htaccess". Il existe de nombreuse manière de configurer, de modifier et de travailler avec ce fichier car il offre une grande flexibilité pour configurer la façon dont apache traite les requête entrantes (redirection, modification URL, limites de mémoire, protection de répertoires…). Cependant Nginx ne prend pas en charge ce genre de fichier. Il est aussi important de noter qu'un des avantages principaux d'Apache est qu'il est possible de configurer un fichier ".htaccess" pour chaque niveau ou répertoire de l'arborescence. Apache permet aussi de faire du multisite et de mutualisé les ressources de serveurs sur lequel Apache tourne. Attention toute fois, cette flexibilité a un coût, chaque fichier de configuration impact la performance du serveur. Apache peut aussi traiter des pages statiques comme dynamiques et d'interagir avec du PHP en interne si besoin.
 
 | \             | Apache                                                               | Nginx                                                             |
 |---------------|----------------------------------------------------------------------|-------------------------------------------------------------------|
@@ -31,13 +31,13 @@ Apache permet de configurer facilement son serveur web à l'aide du fichier ".ht
 | Perfs         | Performant mais dépendant du nombre de .htaccess                     | Léger et performant                                               |
 ## Solution choisie
 
-Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. L'avantage de la documentation poussée et de sa popularité joue un rôle primordial dans notre choix de laisser tomber Nginx qui peut se montrer . 
+Au vue du comparatif ci-dessus on peut observer que les deux solutions sont viables malgré leurs différences. Le groupe a cependant décidé d'utiliser
+Apache comme serveur web. Ce qui a le plus peser dans la balance sont la facilité de configuration au prix de la performance à grande échelle, la facilité d'accès a la documentation grâce a sa grande popularité et sa stabilité/fiabilité.
 
 ## Configuration/Implémentation
 
-**Apache** 
-- Serveur Debian
-1. Mise à jour : apt-get update et apt-get upgrade
+## Installation d'Apache sur un serveur Debian
+1. Mettre à jour le système : apt-get update && apt-get upgrade
 1. Installer Apache : apt-get install apache2
 1. Redémarrer le service : /etc/init.d/apache2 restart
 
@@ -60,5 +60,6 @@ https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-3984085
 https://kinsta.com/fr/blog/nginx-vs-apache/
 https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
 https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
+https://guillaume-cortes.fr/serveur-web-apache-debian-9/
 
 
