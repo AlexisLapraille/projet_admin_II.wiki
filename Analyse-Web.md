@@ -36,17 +36,11 @@ Apache comme serveur web. Ce qui a le plus peser dans la balance sont la facilit
 
 ## Configuration/Implémentation
 
-## Installation d'Apache sur un serveur Debian
-1. Mettre à jour le système : apt-get update && apt-get upgrade
-1. Installer Apache : apt-get install apache2
-1. Redémarrer le service : /etc/init.d/apache2 restart
-
-Arborescence :              
-![](https://github.com/AlexisLapraille/projet_admin_II/blob/main/images/arborescence_apache2.PNG)
-
-**apache2.conf** est le fichier de configuration principal. Il rassemble les éléments en incluant tous les fichiers de configuration restants lors du démarrage du serveur Web.      
-
-**ports.conf** est toujours inclus à partir du fichier de configuration principal. Il est utilisé pour déterminer les ports d'écoute pour les connexions entrantes, et ce fichier peut être personnalisé à tout moment. 
+* Installation d'Apache un des vps du groupe
+* Installation de PHP sur le même vps
+* Installer (ou connecter) le vps à la base de données du projet
+* Lier le domaine des sites au vps
+* Sécuriser l'accès au domaine b2b
 
 --------------------------------------------------------------------------------------
 
