@@ -18,8 +18,17 @@ Donc un logiciel permettant :
 - Ngnix :  C'est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme reverse proxy, cache HTTP, et load balancer. Ses racines sont dans l’optimisation des performances à l’échelle, NGINX surpasse souvent d’autres serveurs web populaires dans les tests de benchmarks, en particulier dans les situations avec un contenu statique et/ou des requêtes simultanées élevées
 
 ## Comparatif   
+Apache vs Nginx
 
+Apache permet de configurer facilement son serveur web à l'aide du fichier ".htaccess". Il existe de nombreuse manière de configurer, de modifier et de travailler avec ce fichier car il offre une grande flexibilité pour configurer la façon dont apache traite les requête entrantes (redirection, modification URL, limites de mémoire, protection de répertoires…). Cependant Nginx ne prend pas en charge ce genre de fichier. Il est aussi important de noter qu'un des avantages principaux d'Apache est qu'il est possible de configurer un fichier ".htaccess" pour chaque niveau ou répertoire de l'arborescence. Apache permet aussi de faire du multisite et de mutualisé les ressources de serveurs sur lequel Apache tourne. Attention toute fois, cette flexibilité a un coût, chaque fichier de configuration impact la performance du serveur. 
 
+| \             | Apache                                                               | Nginx                                                             |
+|---------------|----------------------------------------------------------------------|-------------------------------------------------------------------|
+| Configuration | Très facile                                                          | Facile en surface mais complexe si l'on veut intégrer des modules |
+| Support       | Windows et Linux complet                                             | Linux complet / Peu compatible avec Windows                       |
+| Popularité    | Très populaire / installé par défaut sur certaine distribution Linux | Populaire / grande croissance                                     |
+| Documentation | Complète                                                             | Complète                                                          |
+| Perfs         | Performant mais dépendant du nombre de .htaccess                     | Léger et performant                                               |
 ## Solution choisie
 
 Au vue du comparatif ci-dessus le groupe a décidé d'utiliser le serveur web Apache. L'avantage de la documentation poussée et de sa popularité joue un rôle primordial dans notre choix de laisser tomber Nginx qui peut se montrer . 
